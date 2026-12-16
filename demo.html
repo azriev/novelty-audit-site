@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверить нас за 5 минут — артефакт доверия | Новизна-аудит</title>
+<meta name="description" content="Открытый тест инструмента: замороженный golden-кейс, хеши SHA-256, эталонный вердикт FAIL, selftest. Проверьте нас за 5 минут — не веря на слово.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/demo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Проверить нас за 5 минут">
+<meta property="og:description" content="Открытый тест инструмента: замороженный golden-кейс, хеши SHA-256, эталонный вердикт FAIL, selftest. Проверьте нас за 5 минут — не веря на слово.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/demo.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_demo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Проверить нас за 5 минут: golden-кейс с хешами SHA-256 и самопроверка selftest">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- TODO:ЗАМЕНИТЬ SITE (3 абсолютных URL). -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  h3 { font-size:1.05em; margin-top:1.6em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  pre { background:#0f1720; color:#d9e3f0; border-radius:8px; padding:14px 16px; overflow-x:auto; font-size:.85em; line-height:1.5; }
+  code { background:#eef1f6; border-radius:4px; padding:1px 5px; font-size:.9em; }
+  pre code { background:none; padding:0; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .ok { color:#1a7a3a; font-weight:600; }
+  .fail { color:#a33; font-weight:600; }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.9em; } th, td { padding:7px 8px; } .cta.alt { margin-left:0; margin-top:8px; } pre { font-size:.75em; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="cases_index.html">Кейсы</a></li>
+    <li><a href="docs_index.html">Доки</a></li>
+    <li><a href="blog/">Блог</a></li>
+    <li><a href="index_en.html">EN</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<span class="tag">Артефакт доверия</span>
+<h1>Проверить нас за 5 минут</h1>
+<p class="lead">Мы не верим себе — и предлагаем вам не верить нам на слово. Ниже не «магия ИИ» и не предсказание: это <strong>тест нашего инструмента</strong> на замороженном эталонном кейсе. Вход, эталонный ответ и хеши зафиксированы заранее и открыты. Доверие через воспроизводимость, а не через слова.</p>
+
+<h2>Честная рамка (прочитать первой)</h2>
+<div class="box warn">
+  <p>Это <strong>тест тулинга, а не предсказание</strong>. Формула v3, лежащая в основе измерителя, <u>не валидирована</u> как предсказатель — предсказания мы не продаём и не делаем. Что здесь проверяется: детерминированность инструмента, работа контрольных механизмов (placebo-плечо), консервативность порога. Всё, что помечено [Ф] ниже, выполнено кодом и воспроизводимо; оценка применимости к вашей задаче — отдельный разговор, оформляемый протоколом с пре-регистрацией критериев ДО прогона.</p>
+</div>
+
+<h2>Что за кейс вы будете проверять</h2>
+<p>Замороженный golden-кейс <code>golden/nu/v1/</code>: вход, эталонный вердикт и паспорт кейса неизменяемы, SHA-256-хеши зафиксированы в <code>MANIFEST.md</code> заранее.</p>
+<table>
+  <tr><th>Файл</th><th>Что это</th><th>SHA-256 (начало)</th></tr>
+  <tr><td><code>input.tsv</code></td><td>замороженный вход: 60 позиций, 3 когорты (A, B — по 20, K=10, n=10, k=8; C — контроль пустого enrichment)</td><td><code>FA430B11…</code></td></tr>
+  <tr><td><code>expected_verdict.json</code></td><td>эталонный вердикт от <code>cli.py run</code> (T2–T6), зафиксирован 2026-12-15 UTC</td><td><code>53CED888…</code></td></tr>
+  <tr><td><code>MANIFEST.md</code></td><td>паспорт кейса: хеши, команда, допуск диффа</td><td>—</td></tr>
+</table>
+
+<h2>Почему мы показываем FAIL, а не красивый PASS</h2>
+<div class="box">
+  <p>Эталонный вердикт этого кейса — <strong class="fail">FAIL</strong>: z=2.615 &lt; z_min=3.0, поэтому cohort_pass_count=0 &lt; 2. При этом плацебо-контроль чист: 0 срабатываний из 200 прогонов на бессмысленном плече (placebo_pass=true). Формально p=0.0115 — «почти значимо». Наш протокол в такой ситуации <strong>обязан отвечать FAIL — и отвечает</strong>.</p>
+  <p>Мы сознательно показываем кейс, где инструмент <strong>отказывается подтверждать слабый сигнал</strong>. Инструмент, который «всегда подтверждает», стоит ноль: он не отличает находку от самовнушения. Консервативный протокол — это ядро нашей позиции «честность-как-продукт», а не маркетинговая деталь.</p>
+  <p>Дополнительно, ядро измерителя проходит самотест: <code>enrichment_core.py</code> self-test 3/3 посаженных когорт + 0/200 плацебо; <code>cli.py selftest</code> — PASS.</p>
+</div>
+
+<h2>Инструкция: 5 минут, сам проверь наш selftest</h2>
+<p>Понадобится Python 3.10+. Команды показаны для Windows PowerShell; на macOS/Linux те же шаги выполняются без изменений логики (хеши — <code>shasum -a 256</code>).</p>
+
+<pre><code># 0) Получите папку проекта (мы присылаем архив/ссылку; внутри research/alien-forks/)
+cd research\alien-forks
+
+# 1) Проверьте заморозку входа и эталона (хеши должны совпасть с MANIFEST.md)
+Get-FileHash golden\nu\v1\input.tsv -Algorithm SHA256
+Get-FileHash golden\nu\v1\expected_verdict.json -Algorithm SHA256
+Get-FileHash tooling\cli.py -Algorithm SHA256
+
+# 2) Запустите selftest ядра (ожидание: PASS 3/3, placebo 0/200)
+python tooling\cli.py selftest
+
+# 3) Воспроизведите golden-кейс (ожидание: exit code 1 — это ОЖИДАЕМЫЙ FAIL)
+python tooling\cli.py run --input golden\nu\v1\input.tsv `
+  --t0 vocab-synth-2026-12-16 --date 2026-12-16 --seed 20260301 &gt; my_verdict.json
+
+# 4) Сравните с эталоном (ожидание: MATCH; различия в run_utc — норма)
+python tooling\compare_golden.py golden\nu\v1\expected_verdict.json my_verdict.json</code></pre>
+
+<p class="muted">Опционально, весь набор проверок сразу: <code>pwsh -File research\alien-forks\tooling\verify_all.ps1</code> — сводная таблица PASS/FAIL/SKIP, exit 0 = всё чисто.</p>
+
+<h2>Критерии: «нас можно верифицировать»</h2>
+<table>
+  <tr><th>#</th><th>Проверка</th><th>Ожидаемый результат</th></tr>
+  <tr><td>1</td><td>Хеши входа и эталона совпали с MANIFEST.md</td><td class="ok">совпадают</td></tr>
+  <tr><td>2</td><td>Selftest ядра</td><td class="ok">PASS 3/3, placebo 0/200</td></tr>
+  <tr><td>3</td><td><code>compare_golden.py</code></td><td class="ok">exit code 0 (MATCH, допуск rel_tol=1e-9)</td></tr>
+  <tr><td>4</td><td><code>my_verdict.json</code></td><td>verdict=<strong class="fail">FAIL</strong>, placebo_rate=0.0, z=2.615</td></tr>
+</table>
+<p><strong>Если что-то не сошлось — это наш баг, а не ваша ошибка.</strong> Пришлите вывод шагов 1–4 — чиним публично. Побайтовое совпадение с эталоном допускает единственное различие: поле <code>run_utc</code> (метка времени прогона) — это норма и часть дизайна проверки.</p>
+
+<h2>Чего этот тест НЕ доказывает</h2>
+<div class="box warn">
+  <ul>
+    <li><strong>Не доказывает, что метод предсказывает успех темы.</strong> Формула v3 не валидирована; предсказания не продаём. Golden-кейс показывает только корректность тулинга.</li>
+    <li><strong>Не заменяет протокол на ваших данных.</strong> Прогон по вашей задаче оформляется отдельным протоколом с пре-регистрацией критериев до прогона; иначе это не измерение, а подгонка.</li>
+    <li><strong>Не является гарантией результата услуги.</strong> Аудит направления — ручной разбор открытых источников с маркировкой [Ф]/[С]/[Г]; тулинг — один из инструментов этого разбора, не оракул.</li>
+  </ul>
+</div>
+
+<h2>Частые вопросы о проверке</h2>
+<details open><summary>Почему я должен верить хешам в MANIFEST.md?</summary>
+<p>Вам и не нужно верить нам на слово — в этом смысл проверки. MANIFEST.md фиксирует хеши <em>на дату заморозки</em>; если мы когда-нибудь подменим вход или эталон, хеши разойдутся, и это будет видно любому, у кого сохранён архив. Заморозка + хеши + открытая команда = метод, который нельзя тихо переписать задним числом.</p>
+</details>
+<details><summary>Exit code 1 — это же ошибка?</summary>
+<p>В этом кейсе — нет. <code>cli.py run</code> возвращает exit 1, когда вердикт FAIL, и это <em>ожидаемый</em> результат golden-кейса: сигнал слабее порога. Критерием успеха является не exit code, а совпадение с эталоном (шаг 4, MATCH) и состав вердикта.</p>
+</details>
+<details><summary>Что значит «placebo 0/200»?</summary>
+<p>Это контрольное плечо: инструмент прогоняется 200 раз на заведомо бессмысленном (перемешанном) словаре. Честный измеритель на шуме не должен «находить» ничего — и не находит: 0 ложных срабатываний из 200 при правильно настроенном пороге. Без контрольного плеча нет способа отличить находку от самовнушения.</p>
+</details>
+<details><summary>Где взять архив проекта для шага 0?</summary>
+<p>Напишите нам — пришлём архив или ссылку с папкой <code>research/alien-forks/</code> (тулинг + golden-кейс). Проверка не требует покупки или регистрации.</p>
+<p><a href="https://t.me/furastiera">Запросить архив в Telegram →</a></p>
+</details>
+<details><summary>Это опенсорс?</summary>
+<p>Тулинг и golden-кейс предоставляются для проверки воспроизводимости вместе с архивом; условия переиспользования обсуждаются отдельно. Метод описан открыто на странице <a href="about.html">«О методе»</a>.</p>
+</details>
+
+<h2>Что дальше</h2>
+<p>Если проверка прошла — вы знаете о нашем инструменте больше, чем знает о своих большинство продавцов «ИИ-аналитики». Дальше можно:</p>
+<ul>
+  <li>посмотреть, <a href="about.html">как устроен метод</a> и каковы его честные ограничения;</li>
+  <li>выбрать формат работы в <a href="pricing.html">прайс-листе</a>;</li>
+  <li>посмотреть, как это выглядит на практике: <a href="cases_index.html">12 демонстрационных кейсов</a> (синтетические данные, честно помечено);</li>
+  <li>или сразу написать нам 2–3 предложениями о вашей теме.</li>
+</ul>
+<p>
+  <a class="cta" href="https://t.me/furastiera">Написать в Telegram →</a>
+  <a class="cta alt" href="index_ru.html">На главную →</a>
+</p>
+
+<footer>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="cases_index.html">Кейсы</a> · <a href="docs_index.html">Доки</a> · <a href="blog/">Блог</a> · <a href="index_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения маркируются [Ф]/[С]/[Г]. Статус тулинга на этой странице — [Ф]: выполнено кодом (selftest 3/3, golden воспроизводим 21/21 полей); «не подтверждено»: валидация формулы v3 на реальных доменных данных.</p>
+</footer>
+
+</main>
+</body>
+</html>

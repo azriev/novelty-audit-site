@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документация метода: 12 открытых страниц | Новизна-аудит</title>
+<meta name="description" content="Открытая документация метода: что такое замороженный chance-бейзлайн, атомы идей, протокол за 5 шагов, placebo-контроль, границы применимости.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/docs_index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Документация метода: 12 открытых страниц">
+<meta property="og:description" content="Открытая документация метода: что такое замороженный chance-бейзлайн, атомы идей, протокол за 5 шагов, placebo-контроль, границы применимости.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/docs_index.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_docs.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Метод в открытом доступе: документация, блог и замороженный chance-бейзлайн">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- TODO:ЗАМЕНИТЬ SITE (3 абсолютных URL). -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  h3 { font-size:1.05em; margin-top:1.6em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .num { text-align:center; white-space:nowrap; }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.82em; } th, td { padding:6px 7px; } .cta.alt { margin-left:0; margin-top:8px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="cases_index.html">Кейсы</a></li>
+    <li><a href="docs_index.html">Доки</a></li>
+    <li><a href="blog/">Блог</a></li>
+    <li><a href="index_en.html">EN</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<span class="tag">Документация</span>
+<h1>Документация метода: 12 страниц открытой методологии</h1>
+<p class="lead">Метод «замороженный chance-бейзлайн» (frozen baseline) задокументирован открыто: что он измеряет, как замораживается, как проверяется — и где <strong>не работает</strong>. Это documentation, не маркетинг: продающих призывов на страницах нет, каждый документ самодостаточен.</p>
+
+<div class="box warn">
+  <p><strong>Честный дисклеймер портала.</strong> Метод — <strong>эвристика-измеритель, не предсказатель</strong>. Он построен при разборе одной реплицируемой работы (arXiv:2603.01092, публичный разбор alien-space, 10 циклов красной команды). Он умеет <strong>измерять</strong> перепредставленность и дефицит комбинаций идей против случайного ожидания. Он <strong>не умеет</strong> говорить, что дефицитная тема «выстрелит». Формула v3 <strong>не валидирована</strong> как предсказатель — предсказания не продаются и не делаются [Ф, позиция разбора]. Статус метода: «схема с готовым протоколом» — протокол описан; с тех пор выполнен первый полный прогон по пре-регистрации на Google Books Ngram — честный FAIL; формула v3 этим прогоном не валидирована [С]. Маркировка по всему порталу: <strong>[Ф]</strong> — проверенный факт (источник указан); <strong>[С]</strong> — суждение/иллюстративный расчёт; <strong>[Г]</strong> — гипотеза; «не подтверждено» — не проверено.</p>
+</div>
+
+<h2>Карта портала</h2>
+<table>
+  <tr><th class="num">#</th><th>Страница</th><th>Аудитория</th><th>Ядро</th></tr>
+  <tr><td class="num">d01</td><td><a href="../docs/d01_what_is_frozen_baseline.md">Что такое замороженный бейзлайн (простыми словами)</a></td><td>все</td><td>определение, 4 заморозки, пример O/E, golden-FAIL, 5 мифов</td></tr>
+  <tr><td class="num">d02</td><td><a href="../docs/d02.md">Атомы идей: как мы режем тексты</a></td><td>все</td><td>определение атома, критерии годности, LLM-ловушки, ошибки атомизации</td></tr>
+  <tr><td class="num">d03</td><td><a href="../docs/d03.md">Коэффициент связности: определение и примеры</a></td><td>продвинутые</td><td>μ = O/E, z-оценка, слияние μ+ν (0.445/0.950 [Ф]), Uzzi/β</td></tr>
+  <tr><td class="num">d04</td><td><a href="../docs/d04.md">Дефицит доступности: почему мало кто может</a></td><td>продвинутые</td><td>ν [С], two-tower и 39 791 репертуар [Ф], Swanson/Sourati инверсия, Fleming</td></tr>
+  <tr><td class="num">d05</td><td><a href="../docs/d05.md">Протокол за 5 шагов (полный, с командами)</a></td><td>практики</td><td>КВАЛИФИКАЦИЯ → ЗАМОРОЗКА → ИЗМЕРЕНИЕ → ПРОВЕРКА → ВЫНЕСЕНИЕ; манифест, чек-лист</td></tr>
+  <tr><td class="num">d06</td><td><a href="../docs/d06.md">Заморозка и хеши: защита от подгонки</a></td><td>практики</td><td>4 объекта заморозки, t₀-основания, SHA-256, 6 ошибок, ретро-режим</td></tr>
+  <tr><td class="num">d07</td><td><a href="../docs/d07.md">Placebo-контроль: зачем и как</a></td><td>практики</td><td>placebo 0/200 [Ф], правила прогона, калибровка порога, «грязный» placebo</td></tr>
+  <tr><td class="num">d08</td><td><a href="../docs/d08.md">Красные команды: 5 атак на нашу же формулу</a></td><td>скептики</td><td>Goodhart, t₀-скан, популяционный дрейф, пере-эпохизация; реестр 11 DoF</td></tr>
+  <tr><td class="num">d09</td><td><a href="../docs/d09.md">Границы метода: где он НЕ работает</a></td><td>все</td><td>3 конститутивных предела, карта носителей, потолок открытых данных</td></tr>
+  <tr><td class="num">d10</td><td><a href="../docs/d10.md">Данные и лицензии: что можно продавать</a></td><td>практики</td><td>USPTO public domain, ODP-миграция, Ngram CC BY 3.0, запретный список формулировок</td></tr>
+  <tr><td class="num">d11</td><td><a href="../docs/d11.md">FAQ метода (30 вопросов)</a></td><td>все</td><td>6 блоков: суть, процедура, статистика, честность, применимость, продукты</td></tr>
+  <tr><td class="num">d12</td><td><a href="../docs/d12.md">Глоссарий (90 терминов RU/EN)</a></td><td>все</td><td>7 разделов, ★-ядро из 12 терминов</td></tr>
+</table>
+<!-- TODO:ЗАМЕНИТЬ: при публикации на GitHub/хостинге проверить пути к .md-файлам документации; при конвертации в HTML — сохранить относительные ссылки -->
+<p class="muted">Страницы открываются как Markdown-файлы; при публикации на движке они конвертируются в HTML с сохранением относительных ссылок.</p>
+
+<h2>Маршруты чтения</h2>
+<ul>
+  <li><strong>«Просто понять» (≈30 минут):</strong> d01 → d09 → d11 → d12 (★-термины). Честная картина: что метод делает, где не работает, ответы на частые вопросы.</li>
+  <li><strong>«Хочу применить сам» (≈2 часа + свой кейс):</strong> d01 → d02 → d05 → d06 → d07 → d04 → d03 → d12. После d05 заводится собственный кейс — пара атомов вашей области, ведётся через все страницы.</li>
+  <li><strong>«Скептик/покупатель» (≈40 минут):</strong> d01 §6 (golden-FAIL) → d08 (атаки на собственную формулу) → d09 (границы) → d10 (лицензии) → d11 (вопросы 19, 29, 30). Проверяется главное: метод знает свои дыры и умеет говорить «нет» собственным результатам.</li>
+</ul>
+
+<h2>Связь с остальными страницами</h2>
+<ul>
+  <li><a href="about.html">«О методе»</a> — сжатая версия для покупателей: метод + честные ограничения на одной странице.</li>
+  <li><a href="demo.html">«Проверить нас за 5 минут»</a> — golden-кейс тулинга: вход, эталон, хеши, инструкция самопроверки.</li>
+  <li><a href="cases_index.html">Демо-кейсы</a> — как метод выглядит в 12 разобранных (синтетических) доменах.</li>
+  <li><a href="pricing.html">Прайс-лист</a> — коммерческая часть; в самих документах цен нет сознательно (documentation ≠ маркетинг).</li>
+</ul>
+<details><summary>Почему документация открыта, если метод — это то, что вы продаёте?</summary>
+<p>Продаётся не секретность метода, а его исполнение за заказчика: дисциплина заморозки, ручной разбор, документирование и честная маркировка. Открытый протокол — часть продукта: вы можете прочитать метод целиком, применить сами (маршрут 2) или заказать исполнение. Это же делает наши отчёты проверяемыми третьим лицом.</p>
+</details>
+
+<h2>Что дальше</h2>
+<p>
+  <a class="cta" href="https://t.me/furastiera">Задать вопрос о методе в Telegram →</a>
+  <a class="cta alt" href="demo.html">Проверить тулинг за 5 минут →</a>
+</p>
+
+<footer>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="cases_index.html">Кейсы</a> · <a href="docs_index.html">Доки</a> · <a href="blog/">Блог</a> · <a href="index_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения маркируются [Ф]/[С]/[Г].</p>
+</footer>
+
+</main>
+</body>
+</html>

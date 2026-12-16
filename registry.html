@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Публичный реестр протоколов: результаты до и после, включая провалы | Новизна-аудит</title>
+<meta name="description" content="Неизменяемый реестр протоколов исследований: записи с датой и хешем SHA-256 до вскрытия данных, вердикты включая FAIL, placebo-контроль. Пошаговая проверка любой записи.">
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  h3 { font-size:1.05em; margin-top:1.6em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  pre { background:#0f1720; color:#d9e3f0; border-radius:8px; padding:14px 16px; overflow-x:auto; font-size:.85em; line-height:1.5; }
+  code { background:#eef1f6; border-radius:4px; padding:1px 5px; font-size:.9em; }
+  pre code { background:none; padding:0; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .ok { color:#1a7a3a; font-weight:600; }
+  .fail { color:#a33; font-weight:600; }
+  .badge { display:inline-block; font-size:.72em; font-weight:700; border-radius:4px; padding:1px 8px; letter-spacing:.04em; white-space:nowrap; }
+  .badge.real { background:#e7f2ea; color:#1a7a3a; border:1px solid #b8dcc4; }
+  .badge.demo { background:#fdf1e3; color:#9a5b00; border:1px solid #ecd3ae; }
+  .status-pill { display:inline-block; font-size:.78em; font-family:ui-monospace,Consolas,monospace; border-radius:4px; padding:1px 7px; background:#eef2f9; color:var(--accent); border:1px solid #d4ddef; white-space:nowrap; }
+  .hash { font-family:ui-monospace,Consolas,monospace; font-size:.82em; word-break:break-all; }
+  @media (max-width:600px) {
+    main { padding:24px 14px 44px; } h1 { font-size:1.5em; }
+    table { font-size:.85em; display:block; overflow-x:auto; } th, td { padding:6px 7px; }
+    .cta.alt { margin-left:0; margin-top:8px; } pre { font-size:.75em; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="../index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="../index_ru.html">Главная</a></li>
+    <li><a href="../demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="registry.html">Реестр протоколов</a></li>
+    <li><a href="../pricing.html">Цены</a></li>
+    <li><a href="../about.html">О методе</a></li>
+    <li><a href="../index_en.html">EN</a></li>
+  </ul>
+</nav>
+<!-- TODO:ЗАМЕНИТЬ при публикации: файл называется page.html в репозитории; на хостинге
+     переименовать в registry.html (ссылки в nav выше уже ведут на registry.html) и
+     поправить ../-префиксы, если страница размещается в корне сайта, а не в подпапке. -->
+
+<main>
+
+<span class="tag">Реестр протоколов</span>
+<h1>Публичный реестр протоколов: мы фиксируем результаты до и после — включая провалы</h1>
+<p class="lead">Большинство «исследований» в рекламе — это отбор удачных прогонов задним числом. Наш ответ — неизменяемый реестр: правила измерения фиксируются письменно и хешируются <strong>до</strong> вскрытия данных, вердикт записывается <strong>после</strong> — и провал записывается так же, как успех. Ниже — сами записи, честно помеченные: какие реальные, какие демонстрационные.</p>
+
+<h2>Честная рамка (прочитать первой)</h2>
+<div class="box warn">
+  <p>Это <strong>не блокчейн и не криптографическое нотариальное заверение</strong>. Механика реестра — SHA-256-хеши, неизменяемые файлы и дисциплина публикаций; никаких громких слов за этим не стоит. Хеши пока <strong>self-reported</strong>: внешняя нотариализация (OSF) запланирована, но ещё не выполнена — поле <code>osf_url</code> во всех записях пустое. До неё внешняя точка доверия — только дата публикации и ваши сохранённые копии. Реестр фиксирует <em>дисциплину</em> измерений, а не истинность метода: формула-эвристика v3 <u>не валидирована</u>, предсказания не продаём и не делаем.</p>
+</div>
+
+<h2>Как устроена запись</h2>
+<p>Каждое исследование — YAML-файл с фиксированной структурой (21 обязательное поле схемы F-18): идентификатор, статус, дата создания в UTC, хеш тела <code>content_hash</code>, замороженные параметры протокола (словарь с хешем, точка отсчёта t₀, пороги, критерии успеха и провала) и ссылка на отдельный файл результата. Протокол и результат — <strong>разные файлы</strong>: протокол после записи не редактируется, результат живёт отдельно и на него только ссылаются.</p>
+<table>
+  <tr><th>Поле</th><th>Что фиксирует</th></tr>
+  <tr><td><code>record_id</code>, <code>status</code>, <code>created_utc</code></td><td>идентификатор, статус (<code>pre_registered</code> / <code>post_hoc</code> / <code>withdrawn</code>), дата создания записи</td></tr>
+  <tr><td><code>content_hash</code></td><td>SHA-256 тела записи (без хеша/таймстампов/комментариев); любое содержательное изменение тела меняет хеш</td></tr>
+  <tr><td><code>protocol.*</code></td><td>носитель данных, корпус + <code>snapshot_id</code>, дата заморозки словаря, t₀, словарь <code>g_star</code> с хешем, когорты, флаг лаг-зоны</td></tr>
+  <tr><td><code>params.*</code></td><td>пороги: z_min, поправка BH-FDR, минимум пройденных когорт, размер и лимит placebo-плеча</td></tr>
+  <tr><td><code>success_criteria</code> / <code>fail_interpretation</code></td><td>что будет считаться успехом и провалом — записано <em>до</em> прогона</td></tr>
+  <tr><td><code>results_ref</code></td><td>ссылка на отдельный артефакт результата (вердикт, placebo, число прошедших когорт)</td></tr>
+</table>
+
+<h2>Почему это защита от подгонки</h2>
+<div class="box">
+  <ul>
+    <li><strong>Заморозка до данных.</strong> Словарь (с хешем), t₀, пороги и критерии вердикта записаны до скачивания или вскрытия данных. Поменять правило «после» = создать новую запись с новым хешем.</li>
+    <li><strong>Неизменяемое тело.</strong> Тихая правка протокола задним числом обнаружима: пересчитанный хеш разойдётся с опубликованным.</li>
+    <li><strong>Симметрия провала.</strong> «Не обнаружено» — полноценный результат, который попадает в реестр наравне с успехом. Реестр из одних PASS — витрина, а не реестр.</li>
+    <li><strong>Post-hoc легален, но помечен.</strong> Анализ после результата — нормальная часть работы; нечестна маскировка его под пре-регистрацию. Правила переходов допускают только <code>pre_registered → withdrawn</code>; новый анализ = отдельная запись.</li>
+    <li><strong>Placebo-контроль в каждой записи.</strong> Инструмент обязан на заведомо бессмысленном плече «не находить» ничего — лимит зафиксирован в параметрах записи до прогона.</li>
+  </ul>
+</div>
+
+<h2>Записи реестра</h2>
+<p>Под каждой строкой таблицы — развёрнутая карточка записи. Записи, существующие в рабочем реестре проекта, помечены <span class="badge real">реальная запись</span>; вымышленные примеры, показывающие, как выглядят другие статусы, честно помечены <span class="badge demo">демо-запись</span> — они не являются исследованиями, которые мы проводили. Реестр растёт по мере прогонов; состав записей на этой странице сверяется с реестром на дату публикации.</p>
+
+<table>
+  <tr><th>ID записи</th><th>Статус</th><th>Дата (UTC)</th><th>Суть</th><th>Вердикт / состояние</th><th>content_hash (начало)</th><th>Метка</th></tr>
+  <tr>
+    <td><code>AF-PREREG-NGRAM-PILOT-001</code></td>
+    <td><span class="status-pill">pre_registered</span></td>
+    <td>2026-12-16</td>
+    <td>Пре-регистрация Ngram-пилота до скачивания данных: цель — обкатка тулинга, не подтверждение формулы; словарь-пул 6 178 форм, k=10, диагностический порог 200 — зафиксированы до скачивания</td>
+    <td>прогон выполнен, вердикт — в записи <code>RR-2026-ngram-pilot-t01920</code></td>
+    <td class="hash">— (legacy-формат F-24 без content_hash); словарь sha256 d910aa28…</td>
+    <td><span class="badge real">реальная запись</span></td>
+  </tr>
+  <tr>
+    <td><code>RR-2026-ngram-pilot-t01920</code></td>
+    <td><span class="status-pill">pre_registered</span></td>
+    <td>2026-12-16 17:21:46</td>
+    <td>Протокол Ngram-пилота: t₀=1920, когорты-декады 1920–1970, z_min=3.0, ≥2 пройденных когорт, placebo 200 / max rate 0.05, BH q=0.05, k_count_threshold=10</td>
+    <td><strong class="fail">FAIL</strong> 0/6 когорт; placebo 0/200 (rate 0.0) — контроль чист; отклонения декларированы пост-хок</td>
+    <td class="hash">caca10a3…</td>
+    <td><span class="badge real">реальная запись</span></td>
+  </tr>
+  <tr>
+    <td><code>RR-2026-uspto-claims-01</code><br><span class="muted">(draft-контейнер: <code>…-draft.yaml</code>)</span></td>
+    <td><span class="status-pill">pre_registered (draft)</span></td>
+    <td>2026-12-15 18:20:00</td>
+    <td>Pre-data скелет первой претензии (claim-термины USPTO): данные ещё не скачивались; record_id зарезервирован; хеш обязан быть зафиксирован до первого доступа к данным</td>
+    <td>черновик, content_hash = null (по правилу валидатора для draft)</td>
+    <td class="hash">— (null)</td>
+    <td><span class="badge real">реальная запись (черновик)</span></td>
+  </tr>
+  <tr>
+    <td><code>RR-2026-demo-001-pass</code></td>
+    <td><span class="status-pill">pre_registered</span></td>
+    <td>—</td>
+    <td>Вымышленный пример: как выглядела бы запись с положительным вердиктом (z ≥ 3.0 в 3 из 6 когорт, placebo чист) — для иллюстрации формата</td>
+    <td>PASS 3/6 когорт (вымышленные числа)</td>
+    <td class="hash">— (пример)</td>
+    <td><span class="badge demo">демо-запись</span></td>
+  </tr>
+  <tr>
+    <td><code>RR-2026-demo-002-posthoc</code></td>
+    <td><span class="status-pill">post_hoc</span></td>
+    <td>—</td>
+    <td>Вымышленный пример: повторный анализ с другой нулевой гипотезой, оформленный <em>отдельной</em> записью со ссылкой на исходную — исходная не правится</td>
+    <td>гипотеза сформулирована, прогона нет</td>
+    <td class="hash">— (пример)</td>
+    <td><span class="badge demo">демо-запись</span></td>
+  </tr>
+  <tr>
+    <td><code>RR-2026-demo-003-withdrawn</code></td>
+    <td><span class="status-pill">withdrawn</span></td>
+    <td>—</td>
+    <td>Вымышленный пример: протокол отозван до скачивания данных; тело записи не удаляется, остаётся с пометкой withdrawn</td>
+    <td>отозван до данных</td>
+    <td class="hash">— (пример)</td>
+    <td><span class="badge demo">демо-запись</span></td>
+  </tr>
+</table>
+
+<details open><summary>Карточка: RR-2026-ngram-pilot-t01920 — реальная запись с честным FAIL</summary>
+<p>На дату публикации — одна запись реестра доведена до полного прогона на реальных данных. Хронология и числа — из файлов проекта [Ф]:</p>
+<table>
+  <tr><th>Что</th><th>Значение</th></tr>
+  <tr><td>Корпус (snapshot_id)</td><td>Google Books Ngram v3 eng 2-grams, шарды 2-00505 + 2-00506 (версия 20200217): 565 572 940 + 568 398 514 байт, перекачаны после гейта пре-рега</td></tr>
+  <tr><td>Словарь g_star (заморожен до данных)</td><td><code>q-niche-vocab-draft-v1.txt</code>, 6 178 форм, sha256 <span class="hash">d910aa284a9c325f8459306cfcf57ff89085e8d6f9ebbf0b32a101563536d3fc</span> (по LF-контенту)</td></tr>
+  <tr><td>t₀ / когорты</td><td>1920; декады 1920–1970 (6 пост-t0), 1800–1919 — только базлайн-диагностика</td></tr>
+  <tr><td>Объём агрегации</td><td>6 751 271 биграмм → 84 271 919 строк (биграмм×декада) → 1 424 нишевых биграмма, 6 262 строки выборки</td></tr>
+  <tr><td>Вердикт</td><td><strong class="fail">FAIL</strong>: 0 из 6 когорт прошли (требовалось ≥2); z по декадам от −2.27 до −3.55 (EF 0.86–0.91)</td></tr>
+  <tr><td>Placebo-контроль</td><td class="ok">0 срабатываний из 200, rate 0.0 ≤ 0.05 — PASS</td></tr>
+  <tr><td>Отклонения от пре-рега (декларированы пост-хок)</td><td>null заменён: LLR-коллокационная гипотеза невоспроизводима (1-gram шарды не скачаны) → гипергеометрический null; популяция = 2% детерминированный hash-сэмпл; tagged-порог 10 как прокси. Дрейф-флаг не вычислен (нет totalcounts-2)</td></tr>
+  <tr><td>Честное следствие</td><td>Этот FAIL — результат под <em>заменённой</em> операционализацией, не проверка первичного критерия пре-рега (LLR z≥3.0). Полное соответствие пре-регу требует отдельного догруза данных</td></tr>
+</table>
+<p class="muted">Зачем мы показываем FAIL на видном месте: система честно выдаёт отрицательный результат и фиксирует его в неизменяемом реестре — это и есть проверяемое поведение, которое мы продаём. Прогон, который «всегда подтверждает», не отличает находку от самовнушения.</p>
+</details>
+
+<h2>Связанный артефакт: golden-кейс тулинга (не запись реестра)</h2>
+<p>Отдельно от реестра протоколов существует замороженный эталонный кейс для проверки самого инструмента — он не является исследованием, поэтому не в таблице записей [Ф <a href="../demo.html">demo.html</a>]:</p>
+<table>
+  <tr><th>Файл</th><th>SHA-256 (начало)</th><th>Эталон</th></tr>
+  <tr><td><code>golden/nu/v1/input.tsv</code></td><td class="hash">FA430B11…</td><td>60 строк данных + заголовок, 3 когорты</td></tr>
+  <tr><td><code>golden/nu/v1/expected_verdict.json</code></td><td class="hash">53CED888…</td><td>вердикт <strong class="fail">FAIL</strong> (z=2.615 &lt; 3.0), placebo 0/200</td></tr>
+</table>
+<p>Воспроизводимость [Ф]: повторный прогон даёт побайтово совпадающий JSON, кроме метки времени <code>run_utc</code>; дифф-проверка автоматизирована (<code>compare_golden.py</code>, допуск rel_tol=1e-9).</p>
+
+<h2>Как проверить запись самому (пошагово)</h2>
+<p>Понадобится копия архива проекта (присылаем по запросу, проверка не требует покупки или регистрации) и Python 3.10+. Команды для Windows PowerShell; на macOS/Linux — <code>shasum -a 256</code> вместо <code>Get-FileHash</code>.</p>
+<pre><code># 0) Распакуйте архив проекта и перейдите в его корень
+cd research\alien-forks
+
+# 1) Зафиксируйте хеш файла записи (сверка — со значением из выдачи архива;
+#    на этой странице опубликован ДРУГОЙ хеш — content_hash тела, см. шаг 3)
+Get-FileHash ..\alien-monetize\pilot\RR-pilot-ngram-t01920.yaml -Algorithm SHA256
+
+# 2) Запустите валидатор схемы: 21 поле F-18 + пересчёт content_hash
+#    (точный вызов и флаги — в docstring tooling/rr_validate.py; код первичен)
+python tooling\rr_validate.py
+
+# 3) Сверьте пересчитанный content_hash с опубликованным на этой странице
+#    (caca10a3…); либо прогоните весь набор проверок реестра разом:
+cd tooling
+python -m unittest discover -s tests</code></pre>
+<p><strong>Критерий «запись проверена»:</strong> (1) хеш файла совпал со значением из выдачи архива; (2) валидатор не нашёл нарушений схемы; (3) пересчитанный <code>content_hash</code> совпал с <code>caca10a3…</code>; (4) вердикт в run-facts артефакте совпадает с опубликованным на этой странице (FAIL 0/6, placebo 0/200). Если что-то не сошлось — это наш баг, а не ваша ошибка: пришлите вывод шагов, чиним публично.</p>
+<p class="muted">Ловушка при ручной проверке: хеш словаря <code>d910aa28…</code> посчитан по LF-нормализованному содержимому; git-чекоут с CRLF-концами строк даёт другой хеш сырых байтов. Сначала проверьте концы строк — потом делайте выводы.</p>
+
+<h2>Чего этот реестр НЕ даёт</h2>
+<div class="box warn">
+  <ul>
+    <li><strong>Не блокчейн и не криптографическое заверение.</strong> Только sha256 + неизменяемые файлы + дисциплина публикаций. Мы сознательно не используем слова «блокчейн», «криптографические гарантии», «юридически значимое заверение».</li>
+    <li><strong>Хеши пока self-reported.</strong> До внешней нотариализации (OSF — процедура описана, ещё не выполнена) возможно переписать всё до публикации: файлы, хеши и эту страницу. Закрытие планируется; статус — «не подтверждено».</li>
+    <li><strong>Реестр маленький.</strong> Три реальные записи — это демонстрация механики, а не серия исследований. Демо-строки таблицы — вымышленные.</li>
+    <li><strong>Часть проверок пре-регистрации не выполнена</strong> (дрейф-флаг, первичный LLR-null) — см. карточку записи выше.</li>
+    <li><strong>Формула v3 не валидирована.</strong> Реестр фиксирует дисциплину измерений; он не делает метод предсказателем и не «подтверждает» его.</li>
+  </ul>
+</div>
+
+<p>
+  <a class="cta" href="https://t.me/furastiera">Запросить архив для проверки в Telegram →</a>
+  <a class="cta alt" href="../demo.html">Проверить тулинг за 5 минут →</a>
+</p>
+
+<footer>
+  <p><a href="../index_ru.html">Главная</a> · <a href="../demo.html">Проверка за 5 минут</a> · <a href="registry.html">Реестр протоколов</a> · <a href="../pricing.html">Цены</a> · <a href="../about.html">О методе</a> · <a href="../index_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения маркируются [Ф]/[С]/[Г]; записи, помеченные «демо-запись», вымышлены и помечены так честно. Реестр — sha256 + дисциплина публикаций, не блокчейн и не нотариальное заверение.</p>
+</footer>
+
+</main>
+</body>
+</html>
