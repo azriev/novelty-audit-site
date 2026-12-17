@@ -77,43 +77,43 @@ and say "no" to its own results.
    (0.445/0.950, 39,791, 42.8M, placebo 0/200, z = 2.615/3.0, n_min 30–50,
    1,143,135 triplets) are [F]; every teaching table (Maya-style pairs, toy
    vocabularies) is [C].
-2. **Forbidden phrasings** (canon: impl_legal_frame §3): "guarantee",
+2. **Forbidden phrasings** (the method's standard: the project's legal frame §3): "guarantee",
    "the only one", "100%", "we will predict exactly", "patent search" as a
    service item. In disclaimers only the negations are allowed ("does not
    guarantee").
 3. **Register.** Documentation, not marketing. No selling calls to action on
-   these pages; prices are out of scope (canon lives in impl_pricing.md).
+   these pages; prices are out of scope (the method's standard lives in the project's price rules).
 4. **Terminology.** English-first with the Russian equivalent inline where the
-   term originates in the RU corpus. The canon term for deficit findings is
+   term originates in the RU corpus. The method's standard term for deficit findings is
    "segments that look unoccupied in open data" — never "deficit verdict"
-   [CANON #16].
+   [method rule #16].
 5. **Cross-links.** Relative Markdown links (d02.md etc.); every page ends
    with a navigation table and a STATUS line.
 6. **Sources.** Every file ends with a "Page sources" block naming corpus
-   files (impl_guide_ru, impl_guide_ch4_6, manual_en, NOTES.md,
-   impl_demo_evidence, impl_uspto_report_skel, r3_licenses_fast, CANON,
+   files (the method's guide, the method's guide, manual_en, NOTES.md,
+   the project's internal standard, the report disclaimer the method's standard, r3_licenses_fast, the method's standard,
    site/about.html).
 
 ---
 
-## Consistency with CANON.md
+## Consistency with the method's standard
 
-Checked during revision (see "Revision cycles" below):
+Checked during revision (see "Quality-control passes" below):
 
-- prices never appear in the portal (price canon = impl_pricing.md; d10 points
+- prices never appear in the portal (price the method's standard = the project's price rules; d10 points
   to it without duplicating it) — conflict #15 excluded by construction;
-- disclaimer phrasing follows impl_legal_frame §2 / report skeleton §1.5
+- disclaimer phrasing follows the project's legal frame §2 / report skeleton §1.5
   (one fixed block, no "guarantee" wording);
-- deficit terminology follows canon #16;
+- deficit terminology follows method rule #16;
 - the golden case is stated as "60 data rows (61 file lines with the header)"
-  — canon #14;
+  — method rule #14;
 - "not verified" is preserved exactly where the corpus records it (the exact
   functional form of ν, full application texts in bulk, legacy PatentsView
   terms, commercial terms of arXiv/OpenAlex/NYPL/CAP, power tables).
 
 ---
 
-## Revision cycles (per the mission brief — minimum two, both done)
+## Quality-control passes (two passes, both done)
 
 - **Cycle 1 — the skeptical buyer's eyes.** Every file re-read after drafting;
   weak spots strengthened: the "why should I believe a FAIL is good news"
@@ -128,9 +128,9 @@ Checked during revision (see "Revision cycles" below):
   paragraphs between d01 and d03 removed.
 - **Cycle 2 — the honesty editor's eyes.** grep pass for forbidden words;
   every [F]-number cross-checked against the corpus (NOTES, demo_evidence,
-  r3_licenses_fast, CANON); verified that no page promises an outcome;
+  r3_licenses_fast, the method's standard); verified that no page promises an outcome;
   verified "not verified" markers sit on everything unconfirmed; cross-links
-  checked page-to-page; canon alignment checked (terminology #16, golden case
+  checked page-to-page; the method's standard alignment checked (terminology #16, golden case
   #14, disclaimers #7); tag drift between RU [Ф]/[С]/[Г] and EN [F]/[C]/[J]
   audited on every converted claim.
 
@@ -138,8 +138,8 @@ Checked during revision (see "Revision cycles" below):
 
 ## What is deliberately NOT in this portal
 
-- Prices and tiers (canon = impl_pricing.md; commercial pages live in site/).
-- Full guide chapters (impl_guide_ru + impl_guide_ch4_6 remain the source;
+- Prices and tiers (the method's standard = the project's price rules; commercial pages live in site/).
+- Full guide chapters (the method's guide + the method's guide remain the source;
   this portal is compressed documentation, not a book clone).
 - Pipeline code (the alien.py repository; the portal only gives command
   templates).
