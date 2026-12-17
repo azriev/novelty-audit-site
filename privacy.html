@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — Новизна-аудит</title>
+<meta name="description" content="Как мы обращаемся с вашими данными: получаем только ваши письма и сообщения, не продаём, не передаём третьим лицам, нет трекеров и cookies. Удаление по запросу.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/privacy.html">
+<link rel="alternate" hreflang="ru" href="https://azriev.github.io/novelty-audit-site/privacy.html">
+<link rel="alternate" hreflang="en" href="https://azriev.github.io/novelty-audit-site/privacy_en.html">
+<link rel="alternate" hreflang="x-default" href="https://azriev.github.io/novelty-audit-site/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Политика конфиденциальности — Новизна-аудит">
+<meta property="og:description" content="Получаем только ваши письма и сообщения. Не продаём, не передаём третьим лицам, нет трекеров и cookies. Удаление по запросу.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/privacy.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_main_ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Политика конфиденциальности: сайт не собирает данные, обработка — только по вашим письмам, удаление по запросу">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- DOMAIN OK (apply_new_pages.ps1): домен подставлен в 3 абсолютных URL (canonical, og:url, og:image) ДО гейта; хард-гейт CANON №9 по плейсхолдеру снят. og:image — переиспользован канон-артефакт og_main_ru.png; отдельная og-картинка для политики не создавалась (см. README пакета). -->
+<!-- ЗОНА: privacy_page/ (интегрирует лид → site/privacy.html). Источники состава данных: privacy_policy/data_inventory.md (Д1–Д7) — единственный источник состава; сроки: data_inventory §3 (канона нет, TODO владельца); права/удаление: privacy_policy_draft.md §10; открытые вопросы: privacy_policy/open_legal_questions.md (ОЛ-1/ОЛ-3/ОЛ-5/ОЛ-9) + legal_final/legal_open_questions.md №10. Контакт — по директиве владельца P0. -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .price { font-size:1.2em; font-weight:600; white-space:nowrap; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.9em; } th, td { padding:7px 8px; } .cta.alt { margin-left:0; margin-top:8px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="cases_index.html">Кейсы</a></li>
+    <li><a href="docs_index.html">Доки</a></li>
+    <li><a href="blog/">Блог</a></li>
+    <li><a href="privacy.html">Политика</a></li>
+    <li><a href="index_en.html">EN</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<span class="tag">Конфиденциальность</span>
+<h1>Политика конфиденциальности</h1>
+<p class="lead">Коротко: сайт ничего не собирает. Данные появляются только тогда, когда вы сами нам пишете, — и мы обрабатываем ровно то, что нужно для работы над вашим заказом. Ниже — что это за данные, где они лежат, сколько хранятся и как их удалить.</p>
+
+<!-- ============ КОРОТКО ============ -->
+<div class="box" id="short">
+  <ul>
+    <li><strong>Сайт статический:</strong> без форм, без JavaScript, без аналитики, без cookies и трекеров. При простом чтении страниц мы не получаем о вас ничего.</li>
+    <li><strong>Мы получаем данные только из ваших писем и сообщений</strong> — email, Telegram или чат площадки.</li>
+    <li><strong>Не продаём и не передаём третьим лицам для их целей</strong> — никогда.</li>
+    <li><strong>Удаление по запросу:</strong> напишите на <a href="mailto:kozenetsilya@yandex.ru">kozenetsilya@yandex.ru</a> с пометкой «запрос по ПДн».</li>
+  </ul>
+</div>
+
+<!-- ============ ЧТО ПОЛУЧАЕМ ============ -->
+<h2 id="what">Что мы получаем — и обрабатываем ровно это</h2>
+<p>Обработка начинается с вашего первого письма или сообщения. Состав данных ниже — полный: ничего сверх него мы не собираем и не будем.</p>
+<table>
+  <tr><th>Категория</th><th>Что именно</th><th>Зачем</th></tr>
+  <tr><td><strong>Ваш адрес email</strong></td><td>адрес, с которого вы написали (или ответили на наше письмо)</td><td>ответить, вести переписку по заказу, прислать счёт, отчёт и чек</td></tr>
+  <tr><td><strong>Имя / обращение</strong></td><td>то, как вы себя назвали в переписке</td><td>обращение к вам в переписке и документах</td></tr>
+  <tr><td><strong>Содержание заказа</strong></td><td>тема, дисциплина, для чего нужен отчёт, срок</td><td>исполнить заказ: определить объём, сделать работу</td></tr>
+  <tr><td><strong>Файлы, которые вы прислали</strong></td><td>черновики, фрагменты работы, ссылки на ваши публикации</td><td>использовать в работе над вашим заказом</td></tr>
+  <tr><td><strong>Данные мессенджера</strong></td><td>логин/имя в Telegram, которым вы написали</td><td>ответить и вести диалог (Telegram — основной канал связи)</td></tr>
+  <tr><td><strong>ИНН (только если вы юрлицо/ИП)</strong></td><td>ИНН организации-заказчика</td><td>обязательный реквизит чека</td></tr>
+  <tr><td><strong>Платёжный след</strong></td><td>факт и сумма платежа, дата</td><td>учёт, чек, возврат</td></tr>
+</table>
+<p class="muted">Телефоны не запрашиваем. Платёжные реквизиты клиентов мы не видим: платёж проходит через банк или площадку, нам виден только факт и сумма. Анкет и форм на сайте нет. Тема вашего заказа нигде не публикуется без вашего письменного согласия; отзыв — только с явного согласия, допустимо анонимно.</p>
+
+<!-- ============ ЗАЧЕМ ============ -->
+<h2 id="why">Зачем мы это обрабатываем</h2>
+<ol>
+  <li><strong>Исполнение заказа:</strong> бриф → работа → отчёт → правки → документы (счёт, чек, акт).</li>
+  <li><strong>Переписка с вами:</strong> ответы на вопросы, согласование объёма, срока и цены до старта.</li>
+  <li><strong>Учёт заказов</strong> — в обезличенном виде: без имён, контактов и тем.</li>
+  <li><strong>Чек об оплате</strong> — по налоговым правилам самозанятого.</li>
+</ol>
+<p class="muted">Других целей нет. Рекламных рассылок, «интересных предложений» и передачи списков адресов кому-либо не существует; email-рассылки как направление вообще не запущены и не запустятся до отдельной юридической проверки.</p>
+
+<!-- ============ СКОЛЬКО ХРАНИМ ============ -->
+<h2 id="retention">Сколько мы храним</h2>
+<ul>
+  <li><strong>Переписка и материалы заказа</strong> — хранятся, пока нужны для ведения дел по заказу, включая архив на случай вопросов после сдачи. Конкретный срок хранения ещё не зафиксирован в этой политике: он будет вписан после решения владельца, и мы не назовём срок, который не сможем соблюдать. <span class="muted"></span></li>
+  <li><strong>По вашему запросу удаляем досрочно</strong> — в любой момент, без объяснения причины (см. раздел ниже).</li>
+  <li><strong>Чеки об оплате</strong> хранятся в приложении налоговой службы «Мой налог» — удалить их мы не можем: это документ налогового учёта; аннулирование возможно только при возврате денег.</li>
+  <li><strong>Журнал заказов обезличен:</strong> идентификатор, канал, сумма, срок — без имён, контактов и тем.</li>
+</ul>
+
+<!-- ============ ЧЕГО НЕ ДЕЛАЕМ ============ -->
+<h2 id="not-do">Чего мы НЕ делаем</h2>
+<ul>
+  <li><strong>Не продаём данные</strong> — ни сейчас, ни «в рамках партнёрской программы», ни в любой другой упаковке.</li>
+  <li><strong>Не передаём третьим лицам для их целей:</strong> никаких «партнёров по маркетингу», рекламных сетей, обогащения списков.</li>
+  <li><strong>Нет трекеров, cookies, счётчиков и аналитики.</strong> Сайт не ставит cookies, не загружает внешние скрипты, не имеет форм. Данные при чтении страниц не собираются.</li>
+</ul>
+<p>Технически данные проходят (не «передаются для их целей», а транспортируются и хранятся в рамках работы) через: провайдера электронной почты, Telegram (если вы пишете туда), чаты площадок (Kwork, Avito, Fiverr), налоговую службу при формировании чека и хостинг статического сайта. Это транспорт и обязательные по закону получатели — не «партнёры по данным».</p>
+<p class="muted">Если позже на сайте появится веб-аналитика (план — сервис без cookies), этот раздел будет обновлён <em>до</em> её подключения, а не после. Сейчас счётчиков нет. <span class="muted"></span></p>
+<!--  Счётчик N510 (CF Web Analytics, SWARM_COUNT №510) в статусе «в работе»: на страницу НЕ установлен. При реальном включении: обновить этот абзац (строка «появится аналитика без cookies»), снять маркер, пересчитать grep-прогон. До включения счётчика строку «нет аналитики» не удалять. -->
+
+<!-- ============ КАК УДАЛИТЬ ============ -->
+<h2 id="delete">Как удалить свои данные</h2>
+<p>Напишите на <a href="mailto:kozenetsilya@yandex.ru">kozenetsilya@yandex.ru</a> с пометкой <strong>«запрос по ПДн»</strong> — одним сообщением: кто вы (какой заказ или каким каналом писали) и что просите — уточнить, удалить или отозвать согласие. Мы ответим и исполним запрос в срок до 10 рабочих дней <span class="muted">[Г — собственная публичная планка; её совместимость с законом ещё не подтверждена специалистом]</span>.</p>
+<div class="box">
+  <p><strong>Что удалит запрос «удалить всё»:</strong> переписку и файлы заказа из наших хранилищ (почта, рабочая папка, чаты), ваши имя и контакты из рабочих записей.</p>
+  <p><strong>Что удалить нельзя:</strong></p>
+  <ul>
+    <li>чек об оплате — налоговый документ, живёт в «Мой налог» (аннулируется только при возврате денег);</li>
+    <li>обезличенные строки учёта — ваших данных в них нет;</li>
+    <li>копии переписки, которые хранят у себя мессенджер, почтовый провайдер или площадка, — на них мы не влияем; об их практиках спрашивайте у самих сервисов.</li>
+  </ul>
+</div>
+
+<!-- ============ ЮР-РАМКА ============ -->
+<h2 id="legal">Юридическая рамка — и что эта страница НЕ является</h2>
+<div class="box warn">
+  <ul>
+    <li>Обработка данных ведётся по Федеральному закону № 152-ФЗ «О персональных данных»; оператор — физическое лицо, применяющее налог на профессиональный доход. Точные формулировки статуса и оснований проходят обязательную проверку юриста до финальной публикации политики <span class="muted">[Г]</span>.</li>
+    <li><strong>Эта страница — описание нашей практики, а не юридическая консультация и не юридическое заключение.</strong> Она не заменяет совет специалиста ни вам, ни нам.</li>
+    <li>Формулировки о методе работы (что услугой НЕ является) — на <a href="about.html">странице «О методе»</a> и в футере каждой страницы сайта.</li>
+  </ul>
+</div>
+
+<!-- ============ ЧТО ЕЩЁ НЕ РЕШЕНО ============ -->
+<h2 id="open">Что ещё не решено (честно)</h2>
+<p class="muted">Мы не считаем правильным публиковать политику так, будто все вопросы закрыты. Открытые места перечислены прямо:</p>
+<ul>
+  <li>срок хранения переписки и материалов заказа — не зафиксирован;</li>
+  <li>нужно ли оператору подавать уведомление в Роскомнадзор (реестр операторов) — вопрос юристу, не решён <span class="muted">[Г]</span>;</li>
+  <li>статус хранения переписки в Telegram (трансграничная передача) — не решён <span class="muted">[Г]</span>;</li>
+  <li>срок ответа на запрос по данным (10 рабочих дней) — наша собственная планка, юридическая проверка не проведена <span class="muted">[Г]</span>;</li>
+  <li>аналитика на сайте — сейчас отсутствует; если появится, только без cookies и с обновлением этой страницы.</li>
+</ul>
+
+<!-- ============ КОНТАКТ ============ -->
+<h2 id="contact">Как с нами связаться по вопросам данных</h2>
+<p>Вопросы о данных, запросы на уточнение и удаление: <a href="mailto:kozenetsilya@yandex.ru">kozenetsilya@yandex.ru</a> (пометка «запрос по ПДн») или Telegram — кнопка ниже. Ответим в течение рабочего дня; на запрос по ПДн — до 10 рабочих дней <span class="muted">[Г]</span>.</p>
+<p>
+  <a class="cta" href="mailto:kozenetsilya@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%9F%D0%94%D0%BD">Написать запрос по данным →</a>
+  <a class="cta alt" href="https://t.me/furastiera">Telegram →</a>
+</p>
+<p class="muted">Ответ в течение рабочего дня по обычным вопросам.</p>
+
+<footer>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="cases_index.html">Кейсы</a> · <a href="docs_index.html">Доки</a> · <a href="blog/">Блог</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Политика</a> · <a href="offer.html">Оферта</a> · <a href="refunds.html">Возвраты</a> · <a href="index_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения отчётов маркируются [Ф]/[С]/[Г]. Эта страница описывает практику работы с данными и не является юридической консультацией.</p>
+</footer>
+
+</main>
+</body>
+</html>

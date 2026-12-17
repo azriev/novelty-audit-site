@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика возвратов: когда и как возвращаем оплату</title>
+<meta name="description" content="Полные правила возвратов: когда возвращаем оплату полностью, когда даём возврат или перенос, как запросить возврат и в какой срок возвращаются деньги.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/refunds.html">
+<link rel="alternate" hreflang="ru" href="https://azriev.github.io/novelty-audit-site/refunds.html">
+<link rel="alternate" hreflang="en" href="https://azriev.github.io/novelty-audit-site/refunds_en.html">
+<link rel="alternate" hreflang="x-default" href="https://azriev.github.io/novelty-audit-site/refunds.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Политика возвратов: когда и как возвращаем оплату">
+<meta property="og:description" content="Полные правила возвратов: когда возвращаем оплату полностью, когда даём возврат или перенос, как запросить возврат и в какой срок возвращаются деньги.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/refunds.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_main_ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Политика возвратов: правила опубликованы до оплаты, возврат за несостоявшуюся работу, возврат или перенос при BLOCKED">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- DOMAIN OK (apply_legal_pages.ps1): домен подставлен в 3 абсолютных URL (canonical, og:url, og:image) ДО гейта; хард-гейт CANON №9 по плейсхолдеру снят. -->
+<!-- Якоря каждого раздела — в комментариях «ИСТОЧНИК: ...» и в refunds_log.csv (раздел → якорь → статус). -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .price { font-size:1.2em; font-weight:600; white-space:nowrap; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .steps td:first-child { font-weight:600; white-space:nowrap; }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.9em; } th, td { padding:7px 8px; } .cta.alt { margin-left:0; margin-top:8px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="cases_index.html">Кейсы</a></li>
+    <li><a href="docs_index.html">Доки</a></li>
+    <li><a href="blog/">Блог</a></li>
+    <li><a href="refunds_en.html">EN</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ============ ОГОВОРКА OQ-11 (видимая, обязательна — OQ открыт) ============ -->
+<!-- ИСТОЧНИК: legal_open_questions.md №7 (ст. 782 ГК vs «после приёмки — без возврата» / «оплаченный квартал не возвращается») — юрист-чек J-01 не пройден, OQ ОТКРЫТ; dispute_playbook §2 оговорка -->
+<div class="box warn">
+  <p><strong>Правила публикуются до оплаты — вы принимаете их оплатой.</strong> Часть условий этой политики (в том числе правило о подписке, ниже) сейчас проходит юридическую проверку у специалиста. Позиция может уточняться, ред. от 2026-12-17.</p>
+</div>
+
+<!-- ============ HERO ============ -->
+<span class="tag">Условия сделки</span>
+<h1>Политика возвратов</h1>
+<!-- ИСТОЧНИК: payments_docs/refund_policy.md §1 п.1 дословно (повторено в offer_final §10) -->
+<p class="lead">Возврат — за несостоявшуюся работу, не за нежелательный результат. Мы продаём процесс: честную выгрузку, источники, замороженный бейзлайн.</p>
+
+<!-- ============ ГЛАВНЫЙ ПРИНЦИП ============ -->
+<h2>Главный принцип</h2>
+<!-- ИСТОЧНИК: refund_policy §1 п.1 дословно (цитата); §1 п.2 «публикуем правила до оплаты»; клиентская формулировка — client_faq_unified/faq_client_ru.md:81 дословно -->
+<div class="box">
+  <p>«Не понравился вывод» — не основание возврата. «Отчёт не состоялся по гейту» — основание. Это правило одно для всех заказов и не меняется задним числом: цена и условия фиксируются письменно до старта работ.</p>
+  <p>Ссылка на эту страницу стоит в счёте и в письменном скоупе — правила вы видите до того, как заплатили.</p>
+</div>
+
+<!-- ============ КОГДА ВОЗВРАЩАЕМ ============ -->
+<h2>Когда мы возвращаем деньги</h2>
+<!-- ИСТОЧНИК: refund_policy §2 (матрица решений) — клиентская передача строк 1–8 по смыслу, без новых правил; механика BLOCKED — impl_pricing §1 [Ф] -->
+<table>
+  <tr><th>Ситуация</th><th>Что происходит</th></tr>
+  <tr><td>Вы оплатили предоплату, работы ещё не начались — передумали</td><td>Полный возврат предоплаты. Чек аннулируется. Вопрос «почему» — один и необязательный.</td></tr>
+  <tr><td>Отчёт не состоялся: открытых данных по теме не хватило (статус BLOCKED)</td><td>Ваш выбор: полный возврат предоплаты <strong>или</strong> перенос — на другую тему из списка или на следующий релиз данных.</td></tr>
+  <tr><td>Мы сорвали срок по своей вине, а ждать вы не хотите</td><td>Возврат предоплаты — либо новая дата с приоритетом в очереди, как вы решите. Риск срыва мы предупреждаем заранее, до дедлайна.</td></tr>
+  <tr><td>В процессе выяснилось, что нужно больше оплаченного объёма</td><td>Останавливаемся в рамках оплаченного: сданное передаётся как есть, за неначатую часть — возврат.</td></tr>
+  <tr><td>Платёж пришёл ошибочно или дважды</td><td>Возврат лишней суммы в день обнаружения.</td></tr>
+  <tr><td>Отчёт сдан и принят, потом «не подошло»</td><td>Без возврата — см. раздел «Чего нет» ниже.</td></tr>
+  <tr><td>Просьба вернуть «за то, что не предсказали»</td><td>Отказ: предсказаний мы не продаём и не обещаем.</td></tr>
+</table>
+<p class="muted">Если данных не хватило, отчёт не выдаётся силой: вы получаете честный статус с объяснением, где именно застряло, и выбираете — другой класс, ждать релиз данных или полный возврат. Фразы «почти получилось» и «добавим ещё пару параметров» в такой переписке запрещены правилами проекта.</p>
+
+<!-- ============ ПО ПРОДУКТАМ ============ -->
+<h2>Возврат по типам продуктов</h2>
+<!-- ИСТОЧНИК: refund_policy §3 (по продуктам) — клиентская передача по смыслу; названия продуктов — по CANON П-8, без цен (цены и сроки — на странице цен); строка подписки — refund_policy §3 «Подписка» + offer_final Прил. Б п.5–6 -->
+<p class="muted">Названия продуктов, цены и сроки — на <a href="pricing.html">странице цен</a>; здесь — только правила возврата.</p>
+<table>
+  <tr><th>Продукт</th><th>Предоплата</th><th>Возврат</th></tr>
+  <tr><td>Разовые аудиты и сканы: предварительный скан, карта белых пятен диссертации/НИР, экспресс-аудит, полный аудит, white-space-отчёт под ключ</td><td>50% до старта, 50% после приёмки</td><td>До старта работ — полный возврат. После сдачи — нет.</td></tr>
+  <tr><td>White-label-сканы оптом (5 или 10)</td><td>Полная предоплата пакета</td><td>Возврат за неиспользованные сканы пропорционально, по цене без оптовой скидки. Условие проговаривается до оплаты.</td></tr>
+  <tr><td>Консультация 60 минут</td><td>Полная предоплата слота</td><td>Полный возврат до начала слота; после начала — нет. Неявка без переноса за 12 часов — слот использован.</td></tr>
+  <tr><td>Цифровые продукты: гайд, prereg-pack, курсы</td><td>Полная предоплата</td><td>Полный возврат до передачи доступа или файлов; после передачи — нет. Дефект файла: замена в течение 3 рабочих дней, не починили — возврат.</td></tr>
+  <tr><td>Подписка и разовый выпуск (квартальные форматы)</td><td>Поквартально</td><td>До старта работ над очередным выпуском — возврат неначатого полностью. После старта работ оплаченный квартал не возвращается; отказ действует со следующего квартала. Несостоявшийся выпуск (BLOCKED) — возврат или перенос по вашему выбору; два BLOCKED подряд — расторжение с возвратом средств за неначатые кварталы.</td></tr>
+</table>
+<p class="muted">Условие подписки «после старта работ оплаченный квартал не возвращается» проходит юридическую проверку: позиция может уточняться, ред. от 2026-12-17.</p>
+
+<!-- ============ КАК ЗАПРОСИТЬ ============ -->
+<!-- ИСТОЧНИК: канал и адрес — директива задачи 2026-12-17 (OWNER-BUTTONS P0): kozenetsilya@yandex.ru; срок ответа — Ф sla_policy/response_times §2 «в течение рабочего дня» -->
+<h2>Как запросить возврат</h2>
+<ol>
+  <li>Напишите письмо на <a href="mailto:kozenetsilya@yandex.ru"><strong>kozenetsilya@yandex.ru</strong></a> — или сообщение в том канале, где шла сделка. Если сделка началась на площадке (Kwork, Avito, Fiverr) — запрос идёт через процедуру этой площадки.</li>
+  <li>Укажите: номер заказа или счёта (либо дату платежа), сумму, продукт и что случилось — одного-двух предложений достаточно.</li>
+  <li>Решение принимается по правилам этой страницы — тем правилам, которые действовали на момент вашей оплаты.</li>
+</ol>
+<p>
+  <!-- TODO:ВЛАДЕЛЕЦ: сверить контакт с каноническим — в index_en.html стоит kozenetsilya@gmail.com, здесь директива задачи 2026-12-17 (kozenetsilya@yandex.ru). Прецедент и детали — faq_page/README.md §8. -->
+  <a class="cta" href="mailto:kozenetsilya@yandex.ru?subject=Возврат">Написать письмо о возврате →</a>
+  <a class="cta alt" href="https://t.me/furastiera">Telegram →</a>
+</p>
+<p class="muted">Ответ в течение рабочего дня.</p>
+
+<!-- ============ СРОКИ И МЕХАНИКА ============ -->
+<!-- ИСТОЧНИК: срок/реквизиты — refund_policy §4.1 [Г-срок]; аннулирование чека — refund_policy §1 п.5 + npd_flow §4 [Ф ч. 3–4 ст. 8 422-ФЗ]; юрлицу — refund_records §3.1; площадки — refund_policy §4.2–4.4 -->
+<h2>Сроки и механика возврата</h2>
+<ul>
+  <li>Деньги возвращаются тем же способом, каким пришла оплата, на те же реквизиты — в срок до 5 рабочих дней после решения.</li>
+  <li>Чек на возвращённую сумму аннулируется в день решения. Налог пересчитывается автоматически — с вашей стороны действий не требуется.</li>
+  <li>Если платёж был от юрлица или ИП: аннулирование чека позволяет скорректировать расходы на вашей стороне. Письмо с подтверждением аннулирования пришлём по запросу.</li>
+  <li>Если платёж шёл через площадку — возврат идёт по механике площадки; наш чек аннулируется по факту её завершения.</li>
+</ul>
+
+<!-- ============ ЧЕГО НЕТ ============ -->
+<!-- ИСТОЧНИК: refund_policy §2 строки 6/8; refusals_refunds §2 (честные различия, дословные формулировки); refund_policy §3 (диджитал, слот, подписка); OQ-11-пометка — legal_open_questions №7 -->
+<h2>Чего нет: что не возвращается</h2>
+<div class="box warn">
+  <ul>
+    <li><strong>Полученная услуга.</strong> Отчёт сдан и принят (или прошёл 5 рабочих дней молчания) — работа считается состоявшейся. Несогласие с выводами — не основание возврата: отчёт с датой, источниками и итогами по каждой зоне сделан и доставлен.</li>
+    <li><strong>«Не предсказали» / «не подтвердилась новизна».</strong> Мы не продаём предсказания и не обещаем результат — это написано в условиях до оплаты. «Занятая тема» с доказательствами — тоже результат, и часто самый ценный.</li>
+    <li><strong>Возврат — не признание плохого качества.</strong> Возврат за несостоявшийся отчёт — это честная механика процесса, а не признание дефекта. И наоборот: «не понравилось» не делает состоявшийся отчёт дефектным.</li>
+    <li><strong>Цифровые файлы после передачи доступа</strong> — кроме дефекта файла: замена в течение 3 рабочих дней, не починили — возврат.</li>
+    <li><strong>Консультационный слот после начала</strong> и неявка без переноса за 12 часов.</li>
+    <li><strong>Оплаченный квартал подписки после старта работ над выпуском</strong> — отказ действует со следующего квартала (условие проходит юридическую проверку: позиция может уточняться, ред. от 2026-12-17).</li>
+  </ul>
+</div>
+
+<!-- ============ ПЛОЩАДКИ ============ -->
+<!-- ИСТОЧНИК: refund_policy §2 п.4 / §4.2; offer_final §2.4 «приоритет правил площадки»; запрет внеплощадочных денег — refund_policy §4.2, dispute_playbook Д-1 -->
+<h2>Если сделка была на площадке</h2>
+<p>На Kwork, Avito и Fiverr приоритет имеют правила площадки: деньги держит площадка, возврат и спор идут внутри её процедур (на Kwork — отмена заказа или арбитраж). Вне площадки мы ничего не возвращаем и не принимаем — это защита для обеих сторон. Наша политика дополняет правила площадки в части, которой они не касаются.</p>
+<p class="muted">Если хотите глубже: <a href="faq.html">FAQ</a> — «когда я могу вернуть деньги», срыв сроков и механика BLOCKED.</p>
+
+<footer>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="cases_index.html">Кейсы</a> · <a href="docs_index.html">Доки</a> · <a href="blog/">Блог</a> · <a href="offer.html">Оферта</a> · <a href="refunds.html">Возвраты</a> · <a href="portfolio.html">Демо-кейс</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Политика</a> · <a href="refunds_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения отчётов маркируются [Ф]/[С]/[Г].</p>
+</footer>
+
+</main>
+</body>
+</html>

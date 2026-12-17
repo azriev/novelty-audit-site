@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Публичный реестр протоколов: результаты до и после, включая провалы | Новизна-аудит</title>
-<meta name="description" content="Неизменяемый реестр протоколов исследований: записи с датой и хешем SHA-256 до вскрытия данных, вердикты включая FAIL, placebo-контроль. Пошаговая проверка любой записи.">
+<title>Реестр протоколов: до и после, включая провалы | Новизна-аудит</title>
+<meta name="description" content="Неизменяемый реестр протоколов: записи с датой и хешем SHA-256 до вскрытия данных, вердикты включая FAIL и placebo-контроль. Проверка любой записи.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/registry.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Публичный реестр протоколов: результаты до и после, включая провалы">
+<meta property="og:description" content="Неизменяемый реестр протоколов исследований: записи с датой и хешем SHA-256 до вскрытия данных, вердикты включая FAIL, placebo-контроль. Пошаговая проверка любой записи.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/registry.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_registry.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Публичный реестр протоколов: хеши SHA-256 до вскрытия данных и вердикты включая FAIL">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
   * { box-sizing:border-box; }
@@ -55,17 +67,18 @@
 <body>
 
 <nav class="nav">
-  <a class="brand" href="../index_ru.html">Новизна-аудит</a>
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
   <ul>
-    <li><a href="../index_ru.html">Главная</a></li>
-    <li><a href="../demo.html">Проверить нас за 5 минут</a></li>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="demo.html">Проверить нас за 5 минут</a></li>
     <li><a href="registry.html">Реестр протоколов</a></li>
-    <li><a href="../pricing.html">Цены</a></li>
-    <li><a href="../about.html">О методе</a></li>
-    <li><a href="../index_en.html">EN</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="index_en.html">EN</a></li>
   </ul>
 </nav>
-
+<!-- Размещение решено: build_publish копирует страницу как registry.html в корень сайта;
+     ссылки nav ведут на registry.html, ../-префиксы заменены на корневые относительные пути. -->
 
 <main>
 
@@ -179,7 +192,7 @@
 </details>
 
 <h2>Связанный артефакт: golden-кейс тулинга (не запись реестра)</h2>
-<p>Отдельно от реестра протоколов существует замороженный эталонный кейс для проверки самого инструмента — он не является исследованием, поэтому не в таблице записей [Ф <a href="../demo.html">demo.html</a>]:</p>
+<p>Отдельно от реестра протоколов существует замороженный эталонный кейс для проверки самого инструмента — он не является исследованием, поэтому не в таблице записей [Ф <a href="demo.html">demo.html</a>]:</p>
 <table>
   <tr><th>Файл</th><th>SHA-256 (начало)</th><th>Эталон</th></tr>
   <tr><td><code>golden/nu/v1/input.tsv</code></td><td class="hash">FA430B11…</td><td>60 строк данных + заголовок, 3 когорты</td></tr>
@@ -220,11 +233,11 @@ python -m unittest discover -s tests</code></pre>
 
 <p>
   <a class="cta" href="https://t.me/furastiera">Запросить архив для проверки в Telegram →</a>
-  <a class="cta alt" href="../demo.html">Проверить тулинг за 5 минут →</a>
+  <a class="cta alt" href="demo.html">Проверить тулинг за 5 минут →</a>
 </p>
 
 <footer>
-  <p><a href="../index_ru.html">Главная</a> · <a href="../demo.html">Проверка за 5 минут</a> · <a href="registry.html">Реестр протоколов</a> · <a href="../pricing.html">Цены</a> · <a href="../about.html">О методе</a> · <a href="../index_en.html">English</a></p>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="registry.html">Реестр протоколов</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="index_en.html">English</a></p>
   <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения маркируются [Ф]/[С]/[Г]; записи, помеченные «демо-запись», вымышлены и помечены так честно. Реестр — sha256 + дисциплина публикаций, не блокчейн и не нотариальное заверение.</p>
 </footer>
 

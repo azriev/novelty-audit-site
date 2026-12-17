@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка за 5 минут: воспроизведите цифры движка сами</title>
+<meta name="description" content="Открытая проверка движка: одна команда, замороженный эталон, SHA-256. Честный FAIL, placebo 0/200. Вывод совпадёт посимвольно, кроме метки времени.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/verify.html">
+<link rel="alternate" hreflang="ru" href="https://azriev.github.io/novelty-audit-site/verify.html">
+<link rel="alternate" hreflang="en" href="https://azriev.github.io/novelty-audit-site/verify_en.html">
+<link rel="alternate" hreflang="x-default" href="https://azriev.github.io/novelty-audit-site/verify.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Новизна-аудит">
+<meta property="og:title" content="Проверка за 5 минут: воспроизведите цифры движка сами">
+<meta property="og:description" content="Открытая проверка движка: одна команда, замороженный эталон, SHA-256. Честный FAIL, placebo 0/200. Вывод совпадёт посимвольно, кроме метки времени.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/verify.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_main_ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Проверка движка за 5 минут: одна команда, замороженный эталон, честный FAIL и placebo-контроль">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- DOMAIN OK (apply_verify_pages.ps1): канон-адрес https://azriev.github.io/novelty-audit-site подставлен в 3 абсолютных URL (canonical, og:url, og:image) до гейта; хард-гейт CANON №9 по плейсхолдеру снят. og:image использует канон-ассет мастера (og/og_main_ru.png); после интеграции og_assets_v2 (вариант A — замена файла под тем же именем в publish\og\) тот же путь отдаёт v2-карточку — правка страницы не нужна. -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .price { font-size:1.2em; font-weight:600; white-space:nowrap; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  .steps td:first-child { font-weight:600; white-space:nowrap; }
+  pre { background:#f2f4f8; border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; font-size:.85em; line-height:1.45; }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.9em; } th, td { padding:7px 8px; } .cta.alt { margin-left:0; margin-top:8px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_ru.html">Новизна-аудит</a>
+  <ul>
+    <li><a href="index_ru.html">Главная</a></li>
+    <li><a href="verify.html">Проверить нас за 5 минут</a></li>
+    <li><a href="pricing.html">Цены</a></li>
+    <li><a href="about.html">О методе</a></li>
+    <li><a href="cases_index.html">Кейсы</a></li>
+    <li><a href="docs_index.html">Доки</a></li>
+    <li><a href="blog/">Блог</a></li>
+    <li><a href="index_en.html">EN</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<span class="tag">Проверка за 5 минут</span>
+<h1>Проверьте наш движок сами: одна команда, воспроизводимая цифра</h1>
+<p class="lead">Мы не предлагаем верить нам на слово. Ниже — полная инструкция: от скачивания одного файла до воспроизведённого вердикта с SHA-256-сверкой. Занимает около пяти минут при установленном Python. Никакой регистрации, никакого «оставьте e-mail».</p>
+<p class="muted">English version of this page: <a href="verify_en.html">verify_en.html</a>.</p>
+
+<!-- ============ ЧТО ПОНАДОБИТСЯ ============ -->
+<h2>Что понадобится</h2>
+<div class="box">
+  <ul>
+    <li><strong>Python 3.12+ и numpy</strong> — одна зависимость (ставится командой <code>pip install numpy</code>; scipy опционален).</li>
+    <li><strong>Интернет не нужен, платных API нет;</strong> никаких путей вне этой папки скрипт не читает <span class="muted">[Ф]</span>.</li>
+    <li><strong>Один файл кода</strong> — весь движок; лицензия MIT.</li>
+  </ul>
+</div>
+
+<!-- ============ ШАГ 1 ============ -->
+<h2>Шаг 1. Скачайте alien_audit.py</h2>
+<!-- Движок опубликован: engine/ лежит в корне сайта (17 файлов, SHA256SUMS) — ссылки ниже резольвятся. [RESOLVED] Было: ПУШ ДВИЖКА: ссылка ведёт на /engine/alien_audit.py (путь по плану деплоя) — файл появится в site/engine/ при интеграции; до пуша движка ссылка из собранного сайта вести не будет. -->
+<p>Весь движок — один файл кода: <a href="engine/alien_audit.py">engine/alien_audit.py</a> <span class="muted">[нужен пуш движка]</span>. Сохраните его в пустую папку — там же появятся файлы прогона, если попросите.</p>
+
+<!-- ============ ШАГ 2 ============ -->
+<h2>Шаг 2. Запустите одну команду</h2>
+<p>В папке с файлом выполните:</p>
+<pre><code>python alien_audit.py selftest</code></pre>
+<p>Прогон занимает около 1,5 секунды <span class="muted">[Ф — замерено на машине разработки; на другой машине порядок тот же, но отдельного замера нет — «не подтверждено»]</span>. Команда сверяет golden-кейс (60 строк данных) с каноном, зашитым в манифест: хеши входа и эталонного ответа зафиксированы заранее.</p>
+
+<!-- ============ ШАГ 3 ============ -->
+<h2>Шаг 3. Сравните вывод</h2>
+<p>Реальный вывод прогона (stdout, JSON):</p>
+<pre><code>{
+  "input_sha256_lf": "fa430b11bbc7e088ef67d74a8be82f52a7939e4329a46ef6bbaf9a001b3a05a7",
+  "input_sha256_match": true,
+  "expected_artifact_sha256": "53CED8886D88EECD85603FB18D0C9F0A639E025E42A61E7C526D797FDD2409EC",
+  "expected_artifact_sha256_match": true,
+  "input_file_lines": 61,
+  "input_data_rows": 60,
+  "input_data_rows_match": true,
+  "verdict": "FAIL",
+  "verdict_match": true,
+  "z_cohort_A": 2.615,
+  "z_cohort_B": 2.615,
+  "z_match": true,
+  "EF_cohort_A": 1.6,
+  "EF_match": true,
+  "p_cohort_A": 0.011507068782610578,
+  "placebo_hits": 0,
+  "placebo_n": 200,
+  "placebo_match": true,
+  "placebo_pass": true,
+  "cohort_pass_count": 0,
+  "mu_baseline_cohort_A": 5.0,
+  "verdict_fields_compared": 37,
+  "verdict_diffs": [],
+  "verdict_fields_match": true,
+  "core_self_test_passed": true,
+  "core_signal_detected": true,
+  "core_placebo_hits": 0,
+  "core_placebo_n": 200,
+  "core_scipy_available": true,
+  "selftest_passed": true,
+  "run_utc": "2026-12-17T00:12:48Z"
+}</code></pre>
+<p><strong>Ваш вывод будет совпадать с этим посимвольно — кроме одной строки.</strong> Поле <code>run_utc</code> — метка времени вашего прогона, она меняется от запуска к запуску. Это ожидаемо и зафиксировано в документации движка как санкционированный diff <span class="muted">[Ф]</span>.</p>
+<p>В stderr при этом печатается короткая сводка того же прогона:</p>
+<pre><code>golden: verdict=FAIL z(A)=2.615 z(B)=2.615 EF=1.6 placebo=0/200 input_sha=FA430B11... expected_sha=53CED888... fields_match=True core_placebo=0/200</code></pre>
+<p>Код возврата: <code>0</code>. Если любое число не совпало с каноном — код возврата <code>1</code> и <code>selftest_passed: false</code> <span class="muted">[Ф]</span>.</p>
+
+<!-- ============ ШАГ 4 ============ -->
+<h2>Шаг 4. Что означают цифры</h2>
+<table>
+  <tr><th>Число</th><th>Что означает</th><th>Как сверяется</th></tr>
+  <tr><td><code>verdict: FAIL</code></td><td>Консервативный протокол: z=2.615 &lt; порога z_min=3.0 → 0 когорт прошло при минимуме 2. FAIL — свойство зафиксированных порогов, а не «доказательство отсутствия».</td><td><code>verdict_match: true</code> — вердикт движка совпал с эталоном</td></tr>
+  <tr><td><code>z=2.615</code></td><td>z-гейт обогащения: насколько со-встречаемость k=8 превышает случайный бейзлайн (среднее 5.0, std ≈1.147) при тех же маргиналах когорты.</td><td>Совпадает в обеих когортах A и B</td></tr>
+  <tr><td><code>EF=1.6</code></td><td>Enrichment factor = (k/n)/(K/M) = (8/10)/(10/20); &gt;1 значит «чаще, чем случайно».</td><td><code>EF_match: true</code></td></tr>
+  <tr><td><code>p=0.011507…</code></td><td>Односторонняя p гипергеометрии P(X≥k) — шанс увидеть k≥8 при случайном размещении.</td><td>Пин эталон-артефакта</td></tr>
+  <tr><td><code>placebo 0/200</code></td><td>Ни одна из 200 случайных выборок того же размера не дала такого сигнала при тех же порогах.</td><td><code>placebo_match: true</code>, <code>placebo_pass: true</code></td></tr>
+  <tr><td><code>mu_baseline=5.0</code></td><td>Среднее гипергеометрии n·K/M — случайный бейзлайн со-встречаемости. Это НЕ каноническая mu формулы v3 (см. границы ниже).</td><td>Информационное поле</td></tr>
+  <tr><td>SHA-256 входа <code>FA430B11…</code></td><td>Хеш входа golden-кейса по LF-нормализованному содержимому; пин опубликован заранее.</td><td><code>input_sha256_match: true</code></td></tr>
+  <tr><td>SHA-256 эталона <code>53CED888…</code></td><td>Хеш байтов эталон-артефакта (ожидаемого вердикта), тоже опубликован заранее.</td><td><code>expected_artifact_sha256_match: true</code></td></tr>
+  <tr><td><code>verdict_fields_match: true</code></td><td>Поле-в-поле сравнение вердикта с эталоном: совпали все поля, кроме метки времени. 37 узлов сравнения — методика этого скрипта; канон-факт реестра формулирует то же как 21/21 полей (методика подсчёта другая, суть одна — полное совпадение).</td><td><code>verdict_diffs: []</code></td></tr>
+  <tr><td><code>core_*: 3 сигнала, 0/200</code></td><td>Само-тест статистического ядра: в синтетическую популяцию (50 когорт × 100 items) засажен сигнал в 3 когортах; ядро находит именно их и даёт чистый placebo.</td><td><code>core_self_test_passed: true</code></td></tr>
+</table>
+
+<div class="box warn">
+  <p><strong>FAIL здесь — фича, а не баг.</strong> Эталонный вердикт — FAIL, и это показано намеренно: сигнал слабее замороженного порога, и инструмент честно отказывается его подтверждать. Подгонки параметров под желаемый ответ нет — это главный отличимый признак от «анализов под заказ». Если бы мы показали эталон с PASS, сверять было бы нечего.</p>
+</div>
+
+<!-- ============ ШАГ 5 ============ -->
+<h2>Шаг 5. Границы: что этот движок НЕ делает</h2>
+<div class="box warn">
+  <ul>
+    <li><strong>Это не предсказатель.</strong> Формула v3 «перепредставленность против замороженного chance в датированных фиксациях» НЕ валидирована. Этот инструмент — методология и прозрачность (замороженные параметры, SHA-манифест, placebo), не предсказатель <span class="muted">[Ф]</span>.</li>
+    <li><strong>Реализован только nu-прокси.</strong> Полная пара мер mu/nu формулы v3 не вычисляется; <code>mu_baseline</code> в выводе — случайный бейзлайн гипергеометрии <span class="muted">[Ф — по коду]</span>.</li>
+    <li><strong>Golden-кейс — синтетический.</strong> Числа вердикта — свойства фикстуры, не патентного ландшафта. Внешний бэктест на реальных данных не проведён (отдельная миссия) <span class="muted">[Ф]</span>.</li>
+    <li><strong>Вердикт валиден только при тех же замороженных порогах</strong> (z_min=3.0, ≥2 когорты, BH q=0.05, placebo 200, rate ≤5%); смена порогов меняет вердикт <span class="muted">[Ф]</span>.</li>
+    <li><strong>Переносимость на другие ОС/версии numpy — не подтверждено;</strong> детерминизм placebo опирается на стабильность <code>numpy.random.default_rng</code> (PCG64).</li>
+    <li><strong>Это не патентный поиск и не юридическое заключение.</strong> Инструмент анализирует открытые данные как аналитик; правовые выводы — к патентному поверенному.</li>
+    <li><strong>Терминология.</strong> Об оценках занятости мы говорим мягко: «какие сегменты выглядят незанятыми по открытым данным» — не приговор о дефиците.</li>
+  </ul>
+</div>
+
+<!-- ============ ПОЛНАЯ ИНСТРУКЦИЯ ============ -->
+<h2>Полная инструкция</h2>
+<!-- Движок опубликован: engine/ лежит в корне сайта (17 файлов, SHA256SUMS) — ссылки ниже резольвятся. [RESOLVED] Было: ПУШ ДВИЖКА: ссылка ведёт на /engine/QUICKSTART.md (путь по плану деплоя) — файл появится в site/engine/ при интеграции. -->
+<p>Эта страница — короткий маршрут «проверь сам». Полная документация движка: команды, происхождение golden-кейса, прогон на своём датасете того же формата, тесты — в <a href="engine/QUICKSTART.md">engine/QUICKSTART.md</a> <span class="muted">[нужен пуш движка]</span> и <a href="engine/README.md">engine/README.md</a> <span class="muted">[нужен пуш движка]</span>.</p>
+<p>Список всех проверок сборки — в <a href="registry.html">реестре проверок</a>.</p>
+
+<!-- ============ МЯГКИЙ CTA (канон №17: TG-личка, без давления) ============ -->
+<p class="muted">Проверили и остались вопросы по движку — или хотите такой же структурированный разбор для своей темы? Напишите в <a href="https://t.me/furastiera">Telegram-личку</a>. Форматы работы описаны на <a href="index_ru.html">главной</a>; цен на этой странице нет намеренно.</p>
+
+<footer>
+  <p><a href="index_ru.html">Главная</a> · <a href="demo.html">Проверка за 5 минут</a> · <a href="pricing.html">Цены</a> · <a href="about.html">О методе</a> · <a href="cases_index.html">Кейсы</a> · <a href="docs_index.html">Доки</a> · <a href="blog/">Блог</a> · <a href="index_en.html">English</a></p>
+  <p>Информационно-аналитическая услуга: анализ открытых источников. Не является патентным поиском, юридическим заключением, научной экспертизой содержания или грантовой консультацией. Формула-эвристика v3 не валидирована; предсказания не оказываются и не продаются. Все утверждения отчётов маркируются [Ф]/[С]/[Г].</p>
+</footer>
+
+</main>
+</body>
+</html>

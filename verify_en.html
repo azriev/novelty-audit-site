@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify us in 5 minutes: reproduce the numbers yourself</title>
+<meta name="description" content="Open engine check: one command, frozen golden case, SHA-256. Honest FAIL, placebo 0/200. Output matches except the run timestamp.">
+<link rel="canonical" href="https://azriev.github.io/novelty-audit-site/verify_en.html">
+<link rel="alternate" hreflang="ru" href="https://azriev.github.io/novelty-audit-site/verify.html">
+<link rel="alternate" hreflang="en" href="https://azriev.github.io/novelty-audit-site/verify_en.html">
+<link rel="alternate" hreflang="x-default" href="https://azriev.github.io/novelty-audit-site/verify.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Research Novelty Audit">
+<meta property="og:title" content="Verify us in 5 minutes: reproduce the numbers yourself">
+<meta property="og:description" content="Open engine check: one command, frozen golden case, SHA-256. Honest FAIL, placebo 0/200. Output matches except the run timestamp.">
+<meta property="og:url" content="https://azriev.github.io/novelty-audit-site/verify_en.html">
+<meta property="og:image" content="https://azriev.github.io/novelty-audit-site/og/og_main_en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Verify the engine in 5 minutes: one command, a frozen golden case, honest FAIL, placebo control">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<!-- DOMAIN OK (apply_verify_pages.ps1): the canonical address https://azriev.github.io/novelty-audit-site has been substituted into the 3 absolute URLs (canonical, og:url, og:image) before the gate; the CANON #9 placeholder hard gate is lifted. og:image reuses the master asset (og/og_main_en.png); after the og_assets_v2 integration (variant A — same-name file replacement in publish\og\) the same path serves the v2 card — no page edit needed. -->
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#e3e7ee; --accent:#2456a6; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  .nav { max-width:760px; margin:0 auto; padding:18px 20px 0; font-size:.92em; }
+  .nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  .nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0; padding:0; }
+  .nav a { color:var(--accent); text-decoration:none; }
+  .nav a:hover { text-decoration:underline; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.8em; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.3em; margin-top:2.2em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  p.lead { font-size:1.12em; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:2px 12px; }
+  ul, ol { padding-left:1.3em; }
+  li { margin:.35em 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; margin:1.2em 0; }
+  .box.warn { border-left:4px solid #b8860b; background:#fffdf5; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#f2f4f8; }
+  .price { font-size:1.2em; font-weight:600; white-space:nowrap; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; border-radius:8px; padding:14px 28px; margin-top:8px; }
+  .cta:hover { background:#1c4687; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
+  .cta.alt:hover { background:#eef2f9; }
+  footer { margin-top:3em; font-size:.85em; color:var(--muted); border-top:1px solid var(--line); padding-top:1em; }
+  details { border-bottom:1px solid var(--line); padding:.7em 0; }
+  summary { font-weight:600; cursor:pointer; }
+  .muted { color:var(--muted); }
+  pre { background:#f2f4f8; border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; font-size:.85em; line-height:1.45; }
+  @media (max-width:600px) { main { padding:24px 14px 44px; } h1 { font-size:1.5em; } table { font-size:.9em; } th, td { padding:7px 8px; } .cta.alt { margin-left:0; margin-top:8px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index_en.html">Novelty Audit</a>
+  <ul>
+    <li><a href="index_en.html">Home</a></li>
+    <li><a href="verify_en.html">Verify us in 5 minutes <span class="muted">(RU)</span></a></li>
+    <li><a href="pricing_en.html">Pricing</a></li>
+    <li><a href="about.html">Method <span class="muted">(RU)</span></a></li>
+    <li><a href="cases_index.html">Cases <span class="muted">(RU)</span></a></li>
+    <li><a href="docs_index.html">Docs <span class="muted">(RU)</span></a></li>
+    <li><a href="blog/">Blog <span class="muted">(RU)</span></a></li>
+    <li><a href="index_ru.html">RU</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<span class="tag">Verify in 5 minutes</span>
+<h1>Verify our engine yourself: one command, a reproducible number</h1>
+<p class="lead">We don't ask you to take our word for it. Below is the full path: from downloading a single file to a reproduced verdict with SHA-256 checks. It takes about five minutes with Python installed. No sign-up, no "leave your email".</p>
+<p class="muted">Русская версия этой страницы: <a href="verify.html">verify.html</a>.</p>
+
+<!-- ============ WHAT YOU NEED ============ -->
+<h2>What you need</h2>
+<div class="box">
+  <ul>
+    <li><strong>Python 3.12+ and numpy</strong> — a single dependency (install with <code>pip install numpy</code>; scipy is optional).</li>
+    <li><strong>No internet needed, no paid APIs;</strong> the script reads nothing outside its own folder <span class="muted">[F]</span>.</li>
+    <li><strong>One file of code</strong> — the whole engine; MIT license.</li>
+  </ul>
+</div>
+
+<!-- ============ STEP 1 ============ -->
+<h2>Step 1. Download alien_audit.py</h2>
+<!-- Engine published: engine/ ships at the site root (17 files, SHA256SUMS) - links below resolve. [RESOLVED] Was: ENGINE PUSH: the link points to /engine/alien_audit.py (deploy-plan path) — the file will appear at site/engine/ during integration; until the engine is pushed, the link will not resolve on the assembled site. -->
+<p>The whole engine is a single file: <a href="engine/alien_audit.py">engine/alien_audit.py</a> . Save it into an empty folder — run artifacts, if you request them, will appear there too.</p>
+
+<!-- ============ STEP 2 ============ -->
+<h2>Step 2. Run one command</h2>
+<p>In the folder with the file, run:</p>
+<pre><code>python alien_audit.py selftest</code></pre>
+<p>The run takes about 1.5 seconds <span class="muted">[F — measured on the development machine; on another machine the order of magnitude should hold, but that is "not confirmed" by an actual measurement]</span>. The command replays a golden case (60 data rows) and checks it against the frozen reference baked into the manifest: hashes of the input and the expected verdict were fixed in advance.</p>
+
+<!-- ============ STEP 3 ============ -->
+<h2>Step 3. Compare the output</h2>
+<p>Real output of a run (stdout, JSON):</p>
+<pre><code>{
+  "input_sha256_lf": "fa430b11bbc7e088ef67d74a8be82f52a7939e4329a46ef6bbaf9a001b3a05a7",
+  "input_sha256_match": true,
+  "expected_artifact_sha256": "53CED8886D88EECD85603FB18D0C9F0A639E025E42A61E7C526D797FDD2409EC",
+  "expected_artifact_sha256_match": true,
+  "input_file_lines": 61,
+  "input_data_rows": 60,
+  "input_data_rows_match": true,
+  "verdict": "FAIL",
+  "verdict_match": true,
+  "z_cohort_A": 2.615,
+  "z_cohort_B": 2.615,
+  "z_match": true,
+  "EF_cohort_A": 1.6,
+  "EF_match": true,
+  "p_cohort_A": 0.011507068782610578,
+  "placebo_hits": 0,
+  "placebo_n": 200,
+  "placebo_match": true,
+  "placebo_pass": true,
+  "cohort_pass_count": 0,
+  "mu_baseline_cohort_A": 5.0,
+  "verdict_fields_compared": 37,
+  "verdict_diffs": [],
+  "verdict_fields_match": true,
+  "core_self_test_passed": true,
+  "core_signal_detected": true,
+  "core_placebo_hits": 0,
+  "core_placebo_n": 200,
+  "core_scipy_available": true,
+  "selftest_passed": true,
+  "run_utc": "2026-12-17T00:12:48Z"
+}</code></pre>
+<p><strong>Your output will match this character by character — except one line.</strong> The <code>run_utc</code> field is the timestamp of your run; it changes from run to run. That is expected and documented in the engine docs as the sanctioned diff <span class="muted">[F]</span>.</p>
+<p>The same run also prints a short summary to stderr:</p>
+<pre><code>golden: verdict=FAIL z(A)=2.615 z(B)=2.615 EF=1.6 placebo=0/200 input_sha=FA430B11... expected_sha=53CED888... fields_match=True core_placebo=0/200</code></pre>
+<p>Exit code: <code>0</code>. If any number fails to match the frozen reference, the exit code is <code>1</code> and <code>selftest_passed: false</code> <span class="muted">[F]</span>.</p>
+
+<!-- ============ STEP 4 ============ -->
+<h2>Step 4. What the numbers mean</h2>
+<table>
+  <tr><th>Number</th><th>What it means</th><th>How it is checked</th></tr>
+  <tr><td><code>verdict: FAIL</code></td><td>Conservative protocol: z=2.615 is below the threshold z_min=3.0 → 0 cohorts passed out of a minimum of 2. FAIL is a property of the fixed thresholds, not "proof of absence".</td><td><code>verdict_match: true</code> — the engine's verdict matched the reference</td></tr>
+  <tr><td><code>z=2.615</code></td><td>Enrichment z-gate: how much the co-occurrence k=8 exceeds the random baseline (mean 5.0, std ≈1.147) given the same cohort marginals.</td><td>Matches in both cohorts A and B</td></tr>
+  <tr><td><code>EF=1.6</code></td><td>Enrichment factor = (k/n)/(K/M) = (8/10)/(10/20); &gt;1 means "more often than by chance".</td><td><code>EF_match: true</code></td></tr>
+  <tr><td><code>p=0.011507…</code></td><td>One-sided hypergeometric p-value P(X≥k) — the chance of seeing k≥8 under random placement.</td><td>Pinned in the reference artifact</td></tr>
+  <tr><td><code>placebo 0/200</code></td><td>None of 200 random samples of the same size produced such a signal under the same thresholds.</td><td><code>placebo_match: true</code>, <code>placebo_pass: true</code></td></tr>
+  <tr><td><code>mu_baseline=5.0</code></td><td>Hypergeometric mean n·K/M — the random co-occurrence baseline. This is NOT the canonical mu of formula v3 (see boundaries below).</td><td>Informational field</td></tr>
+  <tr><td>Input SHA-256 <code>FA430B11…</code></td><td>Hash of the golden-case input over LF-normalized content; the pin was published in advance.</td><td><code>input_sha256_match: true</code></td></tr>
+  <tr><td>Reference SHA-256 <code>53CED888…</code></td><td>Hash of the bytes of the reference artifact (the expected verdict), also published in advance.</td><td><code>expected_artifact_sha256_match: true</code></td></tr>
+  <tr><td><code>verdict_fields_match: true</code></td><td>Field-by-field comparison of the verdict with the reference: all fields matched except the timestamp. 37 comparison nodes is this script's methodology; the frozen fact in the registry states the same as 21/21 fields (a different counting methodology, same substance — a full match).</td><td><code>verdict_diffs: []</code></td></tr>
+  <tr><td><code>core_*: 3 signals, 0/200</code></td><td>Self-test of the statistical core: a signal is planted in 3 cohorts of a synthetic population (50 cohorts × 100 items); the core must find exactly those and produce a clean placebo.</td><td><code>core_self_test_passed: true</code></td></tr>
+</table>
+
+<div class="box warn">
+  <p><strong>The FAIL here is a feature, not a bug.</strong> The expected verdict is FAIL, and it is shown on purpose: the signal is weaker than the frozen threshold, and the tool honestly refuses to confirm it. There is no tuning of parameters toward a desired answer — that is the main recognizable difference from "analysis to order". Had the reference shown PASS, there would be nothing to check.</p>
+</div>
+
+<!-- ============ STEP 5 ============ -->
+<h2>Step 5. Boundaries: what this engine does NOT do</h2>
+<div class="box warn">
+  <ul>
+    <li><strong>This is not a predictor.</strong> Formula v3, "over-representation against a frozen chance baseline in dated fixes", is NOT validated. This tool is methodology and transparency (frozen parameters, SHA manifest, placebo), not a predictor <span class="muted">[F]</span>.</li>
+    <li><strong>Only the nu-proxy is implemented.</strong> The full mu/nu pair of formula v3 is not computed; <code>mu_baseline</code> in the output is the random hypergeometric baseline <span class="muted">[F — per the code]</span>.</li>
+    <li><strong>The golden case is synthetic.</strong> The verdict numbers are properties of a fixture, not of a patent landscape. No external backtest on real data has been run (a separate mission) <span class="muted">[F]</span>.</li>
+    <li><strong>The verdict is valid only under the same frozen thresholds</strong> (z_min=3.0, ≥2 cohorts, BH q=0.05, placebo 200, rate ≤5%); changing the thresholds changes the verdict <span class="muted">[F]</span>.</li>
+    <li><strong>Portability to other OS/numpy versions is not confirmed;</strong> placebo determinism relies on the stability of <code>numpy.random.default_rng</code> (PCG64).</li>
+    <li><strong>This is not a patent search or legal opinion.</strong> The tool analyzes open data as an analyst; for legal conclusions you need a patent attorney.</li>
+    <li><strong>Terminology.</strong> Occupancy estimates are phrased softly: "which segments look unoccupied in open data" — not a "verdict of scarcity".</li>
+  </ul>
+</div>
+
+<!-- ============ FULL DOCS ============ -->
+<h2>Full documentation</h2>
+<!-- Engine published: engine/ ships at the site root (17 files, SHA256SUMS) - links below resolve. [RESOLVED] Was: ENGINE PUSH: the link points to /engine/QUICKSTART.md (deploy-plan path) — the file will appear at site/engine/ during integration. -->
+<p>This page is the short "check it yourself" route. The full engine documentation — commands, golden-case provenance, running it on your own dataset of the same format, tests — is in <a href="engine/QUICKSTART.md">engine/QUICKSTART.md</a>  and <a href="engine/README.md">engine/README.md</a> .</p>
+<p>The full list of build checks is in the <a href="registry.html">verification registry</a>.</p>
+
+<!-- ============ SOFT CTA (canon #17: TG direct message, no pressure) ============ -->
+<p class="muted">Checked it and still have questions about the engine — or want the same structured analysis for your own topic? Write in a <a href="https://t.me/furastiera">Telegram direct message</a>. Work formats are described on the <a href="index_en.html">home page</a>; there are no prices on this page on purpose.</p>
+
+<footer>
+  <p><a href="index_en.html">Home</a> · <a href="demo.html">Verify us in 5 minutes</a> · <a href="pricing_en.html">Pricing</a> · <a href="about.html">Method</a> · <a href="cases_index.html">Cases</a> · <a href="docs_index.html">Docs</a> · <a href="blog/">Blog</a> · <a href="index_ru.html">Русская версия</a></p>
+  <p>Information service: analysis of open sources. Not a patent search, scientific peer review, legal, or grant consulting. The heuristic formula v3 is not validated; no predictions are made or sold. All report claims are labeled [F]/[S]/[G]. The frozen baseline is a snapshot of open data on the audit date, not a forecast.</p>
+</footer>
+
+</main>
+</body>
+</html>

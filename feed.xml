@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Блог: разборы метода | Новизна-аудит</title>
+    <link>https://azriev.github.io/novelty-audit-site/blog/</link>
+    <description>Разборы метода: почему «погуглил — 0 результатов» ≠ тема свободна, 4 механизма слепоты, кейс Swanson, chance-бейзлайн за 2 минуты.</description>
+    <language>ru</language>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link rel="self" type="application/rss+xml" href="https://azriev.github.io/novelty-audit-site/feed.xml"/>
+    <item>
+      <title>«Погуглил — 0 результатов» ≠ тема свободна</title>
+      <link>https://azriev.github.io/novelty-audit-site/blog/post-01-google-0-results.md</link>
+      <guid isPermaLink="true">https://azriev.github.io/novelty-audit-site/blog/post-01-google-0-results.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Аспирант третьего года выбирает тему. Он делает то, чему его никто не учил делать иначе: открывает Google Scholar, вбивает связку терминов — «нейросети + зерновые культуры», скажем — и смотрит на выдачу. Выдача скудная. Пара нерелевантных ссылок, одна диссертация десятилетней давности, всё. Он закрывает вкладку и записывает в блокнот: «тема свободна».</description>
+    </item>
+    <item>
+      <title>Четыре механизма, из-за которых «белые пятна» не видно на глаз</title>
+      <link>https://azriev.github.io/novelty-audit-site/blog/post-02-four-blindness-mechanisms.md</link>
+      <guid isPermaLink="true">https://azriev.github.io/novelty-audit-site/blog/post-02-four-blindness-mechanisms.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>В первом посте серии мы разобрали, почему «погуглил — 0 результатов» не является свидетельством пустоты темы. Здесь мы спускаемся на уровень глубже: дело не в том, что люди «плохо ищут» и надо им объяснить про операторы AND/OR и синонимы. Дело в том, что между вашим глазом и реальной картиной поля стоит четыре систематических механизма слепоты, которые не устраняются усидчивостью. Можно искать усердно, добросовестно и долго — и получить картину, смещённую во всех четырёх местах сразу.</description>
+    </item>
+    <item>
+      <title>Тихо / пусто / свободно: три разных «пустых» темы — и три противоположных стратегии</title>
+      <link>https://azriev.github.io/novelty-audit-site/blog/post-03-quiet-empty-free.md</link>
+      <guid isPermaLink="true">https://azriev.github.io/novelty-audit-site/blog/post-03-quiet-empty-free.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>В научном фольклоре слово «пустая тема» одно. В реальности за ним стоят как минимум три разных состояния поля, и разница между ними — не терминологическая изощрённость, а разница между тремя совершенно разными планами действий. Пойти в «тихую» тему с планом для «пустой» — значит зря потратить полгода. Пойти в «свободную» (по-настоящему скрыто-занятую) с планом для «пустой» — значит добросовестно повторить чужой опубликованный провал, о котором вы не могли знать. Разберём все три состояния по отдельности.</description>
+    </item>
+    <item>
+      <title>Кейс Swanson: как две половинки знания лежали в разных библиотеках почти 30 лет</title>
+      <link>https://azriev.github.io/novelty-audit-site/blog/post-04-swanson-case.md</link>
+      <guid isPermaLink="true">https://azriev.github.io/novelty-audit-site/blog/post-04-swanson-case.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>В 1986 году информатик Дон Р. Суонсон опубликовал работу, которая стала классикой: он показал, что в публичной медицинской литературе десятилетиями лежали две не связанные между собой половины знания, из которых при их соединении следовало совершенно конкретное, проверяемое следствие — а никто из читателей обеих половин этого следствия не сделал [Ф, Swanson-linking, публичный документированный эпизод].</description>
+    </item>
+    <item>
+      <title>Chance-бейзлайн за две минуты: почему без него любая «проверка новизны» — самовнушение</title>
+      <link>https://azriev.github.io/novelty-audit-site/blog/post-05-chance-baseline.md</link>
+      <guid isPermaLink="true">https://azriev.github.io/novelty-audit-site/blog/post-05-chance-baseline.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Исследователь перебирает комбинации понятий в своей области и находит связку, которая нигде не встречается: «прогуглил — ноль результатов». В предыдущих постах серии мы разобрали, почему выдача не является измерением (пост 1) и почему интуиция слепа четырьмя механизмами сразу (пост 2). Здесь мы добираемся до ядра метода: какое сравнение превращает «мне кажется, что пусто» в измерение. Ответ — chance-бейзлайн. Пост написан так, чтобы вы могли объяснить суть метода коллеге за две минуты — и за тот же вечер проверить свою «пустую» пару хотя бы грубо.</description>
+    </item>
+  </channel>
+</rss>
